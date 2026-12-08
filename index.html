@@ -1,0 +1,3164 @@
+<!DOCTYPE html>
+<html lang="es" class="theme-light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NOMBRE DEL NEGOCIO</title>
+<!-- ============================================================
+     SEO / COMPARTIR EN WHATSAPP Y FACEBOOK  ->  EDITAR AL ENTREGAR
+     Cambiar: NOMBRE DEL NEGOCIO, descripcion, TUDOMINIO.com e imagen.
+     La imagen debe ser URL https completa, de ~1200x630 (Cloudinary: c_fill,w_1200,h_630,f_jpg).
+     ============================================================ -->
+<meta name="description" content="Descripción corta del negocio (máx. 160 caracteres).">
+<link rel="canonical" href="https://TUDOMINIO.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:site_name" content="NOMBRE DEL NEGOCIO">
+<meta property="og:title" content="NOMBRE DEL NEGOCIO">
+<meta property="og:description" content="Descripción corta del negocio (máx. 160 caracteres).">
+<meta property="og:url" content="https://TUDOMINIO.com/">
+<meta property="og:image" content="https://TUDOMINIO.com/imagen-compartir.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="NOMBRE DEL NEGOCIO">
+<meta name="twitter:description" content="Descripción corta del negocio (máx. 160 caracteres).">
+<meta name="twitter:image" content="https://TUDOMINIO.com/imagen-compartir.jpg">
+<!-- ============ FIN SEO ============ -->
+<script>
+/* Marca en caché: pone título y favicon al instante, antes de que cargue Firebase. */
+(function(){try{
+  var c=JSON.parse(localStorage.getItem('brand_cache_v1')||'null'); if(!c) return;
+  if(c.n) document.title=c.n;
+  if(c.l && /^https?:\/\//i.test(c.l)){var k=document.createElement('link');k.rel='icon';k.href=c.l;document.head.appendChild(k);}
+}catch(e){}})();
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600;1,700;1,800;1,900&family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+/* Evita mostrar contenido de plantilla antes de confirmar la configuración desde Firebase. */
+html:not(.firebase-ready) body{visibility:hidden;}
+
+/* BRAND MONUMENT — MONOCROMÁTICO */
+:root{
+  color-scheme:light;
+  --bg:#ffffff; --bg-alt:#f2f2f2; --bg-deep:#0a0a0a;
+  --ink:#0a0a0a; --ink-soft:#262626; --gray:#777777;
+  --line:#d4d4d4; --line-2:#0a0a0a;
+  --brand:#0a0a0a; --brand-soft:#262626; --brand-light:#777777;
+  --gold:#0a0a0a;
+  --img-filter:grayscale(1) contrast(1.08);
+  --serif:'Playfair Display',Georgia,serif;
+  --sans:'Inter','Helvetica Neue',sans-serif;
+  --mono:'Inter','Helvetica Neue',sans-serif;
+  --gutter:16px;
+  --pad:20px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+*,*::before,*::after{transition:background-color .35s ease,border-color .35s ease,color .35s ease}
+html{scroll-behavior:smooth;scroll-padding-top:64px;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--bg);color:var(--ink);line-height:1.45;-webkit-font-smoothing:antialiased;overflow-x:hidden;font-size:16px}
+body.no-scroll{overflow:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+button{font-family:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.wrap{width:100%;padding:0 var(--pad);margin:0 auto}
+@media (min-width:720px){ .wrap{width:min(1280px,100% - 56px);margin-inline:auto;padding:0} }
+
+/* ===== TEXTO A PRUEBA DE BALAS + HERO CONTROLADO ===== */
+.brand-name,
+.h-lg, .h-xl, .h-md, .h-mega,
+.svc-name, .svc-name small,
+.b-name, .b-role,
+.res-svc-name, .res-svc-desc,
+.res-barber-name, .res-barber-specialty,
+.review-body blockquote,
+.data-cell .num,
+.footer-brand-name,
+.hero-subtitle,
+.cta-band .h-lg,
+.about-inner .h-md,
+.res-head h2 {
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: auto;
+}
+.brand-name{max-width:min(100%, 22ch);}
+@media (min-width:720px){ .brand-name{max-width:min(100%, 28ch);} }
+/* Hero: evitar guiones automáticos en el nombre y el título principal. */
+.brand-name,.hero-subtitle{-webkit-hyphens:none;hyphens:none;}
+/* Barberos: permitir saltos de línea en nombres y roles sin guiones automáticos. */
+.b-name,.b-role,.res-barber-name,.res-barber-role{-webkit-hyphens:none;hyphens:none;}
+
+.serif{font-family:var(--serif);font-weight:700;letter-spacing:-.02em;line-height:.92}
+.h-mega{font-size:clamp(3.5rem,17vw,10rem);line-height:.82;letter-spacing:-.045em}
+.h-xl{font-size:clamp(2.4rem,9vw,5.6rem);line-height:.9;letter-spacing:-.03em}
+.h-lg{font-size:clamp(1.9rem,6.5vw,3.6rem);line-height:.95;letter-spacing:-.02em}
+.h-md{font-size:clamp(1.4rem,4.5vw,2.2rem);line-height:1.05;letter-spacing:-.015em}
+.meta{font-family:var(--mono);font-size:.68rem;text-transform:uppercase;letter-spacing:.12em;color:var(--gray)}
+.body{font-family:var(--sans);font-size:1rem;line-height:1.6;color:var(--ink-soft)}
+.chapter{display:flex;align-items:center;gap:14px;font-family:var(--mono);font-size:.66rem;text-transform:uppercase;letter-spacing:.15em;color:var(--ink);font-weight:600;padding:16px 0;border-bottom:1.5px solid var(--ink);margin-bottom:28px}
+.chapter::before{content:"◆";color:var(--ink);font-size:.7rem;flex-shrink:0}
+
+.header{position:sticky;top:0;z-index:100;background:var(--bg);border-bottom:1.5px solid var(--ink)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;padding:12px var(--pad);gap:12px}
+@media (min-width:720px){ .header-inner{padding:14px 0;width:min(1280px,100% - 56px);margin:0 auto} }
+.logo{display:flex;align-items:center;gap:10px;flex-shrink:0;font-family:var(--serif);font-size:1.15rem;font-weight:700;letter-spacing:-.01em;line-height:1;color:var(--ink)}
+.logo-mark{width:38px;height:38px;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-size:.9rem;flex-shrink:0;border-radius:50%;overflow:hidden}
+.logo-mark img,.brand-mark-hero img,.footer-brand-mark img{display:block;width:100%;height:100%;object-fit:cover;border-radius:50%}
+.logo small{display:block;font-family:var(--mono);font-size:.55rem;letter-spacing:.1em;color:var(--gray);margin-top:3px;text-transform:uppercase;font-weight:400}
+/* Encabezado móvil: permite que nombre y eslogan largos ocupen varias líneas sin empujar el menú. */
+@media (max-width:719px){
+  .header-inner{min-width:0}
+  .header-inner>.logo{
+    flex:1 1 0;
+    flex-shrink:1;
+    min-width:0;
+    max-width:calc(100% - 52px);
+  }
+  .header-inner>.logo>span:not(.logo-mark){
+    flex:1 1 auto;
+    min-width:0;
+    max-width:100%;
+    white-space:normal;
+    overflow-wrap:anywhere;
+    word-break:normal;
+    -webkit-hyphens:none;
+    hyphens:none;
+    line-height:1.15;
+  }
+  .header-inner>.logo>span:not(.logo-mark) small{
+    display:block;
+    min-width:0;
+    max-width:100%;
+    white-space:normal;
+    overflow-wrap:anywhere;
+    word-break:normal;
+    -webkit-hyphens:none;
+    hyphens:none;
+    line-height:1.25;
+  }
+  .header-tools{flex:0 0 auto}
+}
+.nav{display:none;position:fixed;inset:0;background:var(--bg);z-index:110;padding:80px var(--pad) 32px;flex-direction:column;gap:0;overflow-y:auto;min-height:100dvh}
+.nav.open{display:flex}
+/* Al abrir el menú, la X queda fija por encima del panel a pantalla completa. */
+body.no-scroll .burger{position:fixed;top:12px;right:var(--pad);z-index:120;background:var(--bg)}
+.nav a{font-family:var(--serif);font-size:2.2rem;line-height:1;letter-spacing:-.02em;padding:18px 0;border-bottom:1px solid var(--line);color:var(--ink)}
+.nav a:hover{color:var(--gray)}
+@media (min-width:920px){
+  .nav{display:flex;position:static;inset:auto;min-height:0;background:transparent;padding:0;flex-direction:row;gap:28px;overflow:visible}
+  .nav a{font-family:var(--sans);font-size:.85rem;font-weight:500;padding:0;border:none}
+  .nav a:hover{color:var(--gray)}
+}
+.header-tools{display:flex;align-items:center;gap:8px}
+.header-cta{display:none;background:var(--ink);color:var(--bg);padding:10px 18px;font-size:.76rem;font-weight:600;text-transform:uppercase;letter-spacing:.06em;align-items:center;gap:8px}
+.header-cta:hover{background:var(--gray)}
+@media (min-width:720px){ .header-cta{display:inline-flex} }
+.burger{display:flex;background:none;border:1.5px solid var(--ink);width:40px;height:40px;align-items:center;justify-content:center;font-size:1.1rem;cursor:pointer;color:var(--ink)}
+@media (min-width:920px){ .burger{display:none} }
+
+.hero-monument{padding:48px 0 0;position:relative;overflow:hidden;background:var(--bg);border-bottom:1.5px solid var(--ink)}
+@media (min-width:720px){ .hero-monument{padding:72px 0 0} }
+.hero-monument::before{content:"BARBERÍA";position:absolute;left:50%;top:40%;transform:translate(-50%,-50%);font-family:var(--serif);font-size:clamp(10rem,40vw,32rem);font-weight:900;line-height:.75;letter-spacing:-.05em;color:var(--ink);opacity:.04;pointer-events:none;white-space:nowrap;z-index:0}
+.hero-monument .wrap{position:relative;z-index:1}
+.hero-top{display:flex;flex-direction:column;align-items:center;text-align:center;padding-bottom:40px}
+@media (min-width:720px){ .hero-top{padding-bottom:56px} }
+.brand-mark-hero{width:80px;height:80px;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-size:2rem;border-radius:50%;margin-bottom:24px;flex-shrink:0;overflow:hidden;box-shadow:0 0 0 8px var(--bg-alt)}
+@media (min-width:720px){ .brand-mark-hero{width:110px;height:110px;font-size:2.6rem;margin-bottom:32px;box-shadow:0 0 0 12px var(--bg-alt)} }
+.brand-name{font-family:var(--serif);font-weight:900;font-size:clamp(3.2rem,15vw,9rem);line-height:.82;letter-spacing:-.045em;color:var(--ink);margin:0;display:flex;flex-direction:column;align-items:center}
+.brand-name .line-1{display:block}
+.brand-name .line-2{display:block;font-style:italic;font-weight:400;color:var(--ink);margin-top:-.02em}
+.brand-name .amp{font-style:italic;font-weight:400;color:var(--ink);padding:0 .08em}
+.brand-tagline{font-family:var(--mono);font-size:.72rem;text-transform:uppercase;letter-spacing:.32em;color:var(--gray);margin-top:20px;font-weight:500}
+/* Eslogan del hero: permitir que textos dinámicos largos se ajusten al ancho disponible. */
+.hero-top .brand-tagline{
+  display:block;
+  width:100%;
+  min-width:0;
+  max-width:100%;
+  white-space:normal;
+  overflow-wrap:anywhere;
+  word-break:normal;
+  -webkit-hyphens:none;
+  hyphens:none;
+  text-align:center;
+  line-height:1.35;
+}
+@media (min-width:720px){ .brand-tagline{font-size:.82rem;margin-top:28px} }
+.brand-rule{width:80px;height:1.5px;background:var(--ink);margin:28px auto 0;position:relative}
+@media (min-width:720px){ .brand-rule{width:120px;margin:36px auto 0} }
+.brand-rule::before{content:"◆";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:var(--bg);padding:0 8px;color:var(--ink);font-size:.7rem;font-style:normal}
+.hero-subtitle{margin-top:36px;max-width:44ch;font-family:var(--serif);font-weight:400;font-size:clamp(1.5rem,4.5vw,2.4rem);line-height:1.15;letter-spacing:-.01em;color:var(--ink);text-align:center}
+.hero-subtitle .accent{color:var(--ink);font-style:italic;font-weight:600}
+.hero-lead{margin-top:20px;max-width:44ch;margin-inline:auto;font-family:var(--sans);font-size:1rem;line-height:1.6;color:var(--gray);text-align:center}
+/* Lead del hero: ocupa un ancho real dentro del contenedor flex y centra
+   también las líneas de textos muy largos en pantallas pequeñas. */
+.hero-lead{
+  width:100%;
+  min-width:0;
+  max-width:44ch;
+  margin-inline:auto;
+  text-align:center;
+  white-space:normal;
+  overflow-wrap:anywhere;
+  word-break:normal;
+  hyphens:auto;
+}
+.hero-actions{margin-top:32px;display:flex;flex-direction:column;gap:10px;width:100%;max-width:360px}
+@media (min-width:720px){ .hero-actions{flex-direction:row;justify-content:center;max-width:none;gap:14px} }
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 26px;min-height:52px;font-family:var(--sans);font-size:.8rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;border:1.5px solid var(--ink);cursor:pointer;background:transparent;color:var(--ink);transition:background-color .2s ease,color .2s ease,border-color .2s ease,transform .2s ease}
+.btn:hover{transform:translateY(-1px)}
+.btn-primary{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn-primary:hover{background:var(--gray);border-color:var(--gray);color:var(--bg)}
+.btn-ghost:hover{background:var(--ink);color:var(--bg)}
+.btn-block{width:100%}
+@media (min-width:720px){ .btn-block{width:auto;min-width:220px} }
+.hero-image-full{position:relative;width:100%;overflow:hidden;border-top:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink)}
+.hero-image-full img{width:100%;height:60vh;min-height:360px;object-fit:cover;filter:var(--img-filter)}
+@media (min-width:720px){ .hero-image-full img{height:70vh;min-height:480px} }
+.caption{position:absolute;left:20px;bottom:20px;background:var(--bg);padding:6px 12px;font-family:var(--mono);font-size:.6rem;text-transform:uppercase;letter-spacing:.12em;border:1.5px solid var(--ink);color:var(--ink)}
+@media (min-width:720px){ .caption{left:32px;bottom:32px} }
+.intro-band{padding:40px 0;border-bottom:1.5px solid var(--ink)}
+@media (min-width:720px){ .intro-band{padding:56px 0} }
+.intro-band .meta{margin-bottom:12px;display:block;color:var(--ink);font-weight:600}
+.intro-band .meta::before{content:"◆";margin-right:10px;font-size:.7rem}
+.intro-band .lead{font-family:var(--serif);font-size:clamp(1.3rem,3.5vw,1.8rem);line-height:1.3;color:var(--ink);max-width:52ch;letter-spacing:-.01em}
+/* Eyebrow dinámico de Introducción: permite ajustar textos largos sin desbordar. */
+.intro-band .intro-eyebrow{
+  display:block;
+  width:100%;
+  min-width:0;
+  max-width:52ch;
+  white-space:normal;
+  overflow-wrap:anywhere;
+  word-break:normal;
+  hyphens:auto;
+}
+.data-monument{padding:56px 0;background:var(--bg-alt);border-bottom:1.5px solid var(--ink);position:relative;overflow:hidden}
+@media (min-width:720px){ .data-monument{padding:80px 0} }
+.data-monument::before{content:"";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-family:var(--serif);font-style:italic;font-weight:900;font-size:clamp(12rem,50vw,40rem);line-height:.75;color:var(--ink);opacity:.05;pointer-events:none;white-space:nowrap;z-index:0}
+.data-monument .wrap{position:relative;z-index:1}
+.data-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px 16px}
+@media (min-width:720px){ .data-grid{grid-template-columns:repeat(4,1fr);gap:32px} }
+.data-cell{padding:12px 0;text-align:center;min-width:0;overflow-wrap:anywhere}
+.data-cell .num{font-family:var(--serif);font-size:clamp(2.4rem,8vw,4rem);font-weight:700;line-height:.9;letter-spacing:-.03em;display:block;margin-bottom:8px;color:var(--ink)}
+@media (min-width:720px){ .data-cell .num{font-size:clamp(3rem,5vw,5rem)} }
+.data-cell .num .red{color:var(--ink);font-style:italic;font-weight:400}
+.data-cell .lbl{font-family:var(--mono);font-size:.62rem;text-transform:uppercase;letter-spacing:.12em;color:var(--gray);line-height:1.3}
+.section{padding:48px 0;border-bottom:1.5px solid var(--ink)}
+@media (min-width:720px){ .section{padding:72px 0} }
+.section-head{margin-bottom:28px}
+/* Descripción de ubicación: permitir que incluso palabras muy largas se partan dentro del ancho disponible. */
+#ubicacion .section-head > p{
+  min-width:0;
+  max-width:100%;
+  white-space:normal;
+  overflow-wrap:anywhere;
+  word-break:normal;
+  -webkit-hyphens:none;
+  hyphens:none;
+}
+
+.section-head .meta{margin-bottom:10px;display:block;color:var(--ink);font-weight:600}
+.section-watermark{position:relative;isolation:isolate;overflow:hidden}
+.section-watermark>.wrap{position:relative;z-index:1}
+@media (max-width:380px){
+  .section-watermark::before{right:8px;top:30px;font-size:clamp(2.8rem,14vw,3.4rem);opacity:.035}
+}
+@media (min-width:600px){
+  .section-watermark::before{top:42px;font-size:clamp(5rem,12vw,8rem);opacity:.045}
+}
+@media (min-width:1024px){
+  .section-watermark::before{right:clamp(20px,4vw,56px);top:48px;font-size:clamp(7rem,10vw,9rem);opacity:.05}
+}
+.svc-list{display:grid;grid-template-columns:1fr;gap:14px}
+@media (min-width:720px){ .svc-list{grid-template-columns:1fr 1fr;gap:20px} }
+.svc{display:grid;grid-template-areas:"img" "name" "side";grid-template-columns:minmax(0,1fr);gap:12px;padding:16px;border:1.5px solid var(--ink);background:var(--bg);cursor:pointer;position:relative;overflow:hidden;transition:background-color .25s ease,transform .25s ease,border-color .25s ease;min-width:0}
+.svc:hover{background:var(--bg-alt);border-color:var(--ink);transform:translateY(-2px)}
+.svc::after{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--ink);transform:scaleY(0);transform-origin:top;transition:transform .3s ease}
+.svc:hover::after{transform:scaleY(1)}
+.svc-num{grid-area:num;font-family:var(--mono);font-size:.72rem;color:var(--ink);font-weight:700;letter-spacing:.06em;display:none}
+.svc-img{grid-area:img;overflow:hidden;background:var(--bg-alt);border:1px solid var(--line);aspect-ratio:16/10;min-width:0}
+.svc-img img{width:100%;height:100%;object-fit:cover;filter:var(--img-filter);transition:filter .5s ease,transform .6s ease}
+.svc:hover .svc-img img{filter:grayscale(1) contrast(1.15);transform:scale(1.05)}
+.svc-name{grid-area:name;min-width:0;max-width:100%;font-family:var(--serif);font-size:1.6rem;line-height:1.05;letter-spacing:-.015em;font-weight:700;overflow-wrap:anywhere}
+.svc-name small{display:block;font-family:var(--sans);font-size:.82rem;font-weight:400;letter-spacing:0;color:var(--gray);margin-top:6px;line-height:1.4;overflow-wrap:anywhere}
+/* Servicios: permitir saltos de línea sin insertar guiones automáticos. */
+.svc-name,.svc-name small{-webkit-hyphens:none;hyphens:none;}
+.svc-side{grid-area:side;display:flex;flex-direction:row;align-items:center;justify-content:space-between;gap:10px;min-width:0;flex-wrap:wrap}
+.svc-price{font-family:var(--serif);font-size:2rem;line-height:1;letter-spacing:-.02em;grid-area:price;text-align:right;display:none;font-weight:700;color:var(--ink);white-space:normal;overflow-wrap:anywhere;min-width:0}
+.svc-price small{display:block;font-family:var(--mono);font-size:.6rem;font-weight:400;letter-spacing:.08em;color:var(--gray);margin-top:2px;text-transform:uppercase}
+.svc-duration{font-family:var(--mono);font-size:.6rem;font-weight:400;letter-spacing:.08em;color:var(--gray);text-transform:uppercase;line-height:1.2;display:block;min-width:0;overflow-wrap:anywhere}
+.svc-price-mobile{font-family:var(--mono);font-size:.78rem;font-weight:500;color:var(--ink);letter-spacing:.04em;display:block;margin-top:8px;line-height:1.4;overflow-wrap:anywhere}
+.svc-book{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1.5px solid var(--ink);padding:10px 14px;min-height:40px;max-width:100%;font-size:.72rem;font-weight:600;text-transform:uppercase;letter-spacing:.06em;white-space:nowrap;font-family:var(--sans);color:var(--ink);flex:0 1 auto}
+.svc-book:hover,.svc:hover .svc-book{background:var(--ink);color:var(--bg)}
+.svc-book i{font-size:.6rem}
+@media (min-width:720px){
+  .svc{gap:14px;padding:20px}
+  .svc-name{font-size:1.85rem}
+  .svc-img{aspect-ratio:16/9}
+}
+@media (min-width:1024px){
+  .svc{grid-template-columns:minmax(140px,0.75fr) auto minmax(0,1fr) minmax(90px,auto);grid-template-rows:auto auto;grid-template-areas:"img num name price" "img . side side";column-gap:14px;row-gap:12px;align-items:start}
+  .svc-num{display:block;align-self:start;padding-top:5px;white-space:nowrap}
+  .svc-name{font-size:clamp(1.35rem,1.8vw,1.85rem)}
+  .svc-price{display:block;align-self:start;font-size:clamp(1.5rem,2vw,2rem)}
+  .svc-price-mobile{display:none}
+  .svc-side{align-self:end;justify-content:flex-end;flex-direction:column;align-items:flex-end;gap:5px}
+  .svc-duration{align-self:flex-end;text-align:right}
+  .svc-img{height:100%;min-height:132px;aspect-ratio:auto}
+}
+.svc-hint{margin-bottom:18px;display:block}
+
+/* ===== GALERÍA MÁS FLEXIBLE ===== */
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));grid-auto-rows:140px;gap:8px}
+@media (min-width:720px){ .gallery{grid-template-columns:repeat(auto-fit,minmax(200px,1fr));grid-auto-rows:200px;gap:12px} }
+.g-item{overflow:hidden;position:relative;border:1.5px solid var(--ink);cursor:zoom-in;min-width:0}
+.g-item img{width:100%;height:100%;object-fit:cover;filter:var(--img-filter);transition:filter .5s ease,transform .6s ease}
+.g-item:hover img{filter:grayscale(1) contrast(1.15);transform:scale(1.05)}
+/* Layout especial solo si hay pocos ítems; si hay muchos se vuelve uniforme */
+.gallery:has(.g-item:nth-child(7)) .g-item{grid-column:auto;grid-row:auto}
+.g-item:nth-child(1){grid-column:span 2;grid-row:span 2}
+.g-item:nth-child(2){grid-column:span 1;grid-row:span 1}
+.g-item:nth-child(3){grid-column:span 1;grid-row:span 1}
+.g-item:nth-child(4){grid-column:span 1;grid-row:span 2}
+.g-item:nth-child(5){grid-column:span 1;grid-row:span 1}
+.g-item:nth-child(6){grid-column:span 2;grid-row:span 1}
+@media (max-width:719px){
+  .g-item:nth-child(1){grid-column:span 2;grid-row:span 2}
+  .g-item:nth-child(2),.g-item:nth-child(3){grid-column:span 1}
+  .g-item:nth-child(4),.g-item:nth-child(5){grid-column:span 1}
+  .g-item:nth-child(6){grid-column:span 2}
+}
+.g-item .tag{position:absolute;left:0;bottom:0;background:var(--ink);color:var(--bg);padding:4px 8px;font-family:var(--mono);font-size:.56rem;text-transform:uppercase;letter-spacing:.08em;opacity:0;transform:translateY(4px);transition:opacity .25s ease,transform .25s ease}
+.g-item:hover .tag,.g-item:focus-visible .tag{opacity:1;transform:none}
+@media (hover:none){ .g-item .tag{opacity:1;transform:none} }
+.g-item::after{content:"\f00e";font-family:"Font Awesome 6 Free";font-weight:900;position:absolute;top:8px;right:8px;width:28px;height:28px;display:grid;place-items:center;background:var(--bg);color:var(--ink);font-size:.68rem;opacity:0;transition:opacity .25s ease;border-radius:50%}
+.g-item:hover::after,.g-item:focus-visible::after{opacity:1}
+
+.barbers{display:grid;grid-template-columns:1fr;gap:0;border-top:1.5px solid var(--ink)}
+.barber{display:grid;grid-template-columns:1fr;gap:0;border-bottom:1px solid var(--line);padding:24px 0}
+@media (min-width:720px){
+  .barber{grid-template-columns:1fr 1fr;gap:40px;padding:48px 0;align-items:center}
+  .barber:nth-child(even) .b-photo{order:2}
+  .barber:nth-child(even) .b-info{order:1;text-align:right;align-items:flex-end}
+  .barber:nth-child(even) .b-skills li span:last-child{text-align:left}
+}
+.b-photo{position:relative;overflow:hidden;background:var(--bg-alt);border:1.5px solid var(--ink);aspect-ratio:5/4}
+@media (min-width:720px){ .b-photo{aspect-ratio:4/5} }
+.b-photo img{width:100%;height:100%;object-fit:cover;filter:var(--img-filter);transition:filter .6s ease,transform .9s ease}
+.barber:hover .b-photo img{filter:grayscale(1) contrast(1.15);transform:scale(1.03)}
+.b-photo .tag{position:absolute;left:0;top:0;background:var(--ink);color:var(--bg);padding:5px 9px;font-family:var(--mono);font-size:.6rem;text-transform:uppercase;letter-spacing:.08em}
+.b-info{padding:16px 0 0;display:flex;flex-direction:column;gap:8px;min-width:0}
+@media (min-width:720px){ .b-info{padding:0} }
+.b-name{font-family:var(--serif);font-size:2rem;line-height:1;letter-spacing:-.02em;font-weight:700}
+@media (min-width:720px){ .b-name{font-size:2.8rem} }
+.b-role{font-family:var(--mono);font-size:.68rem;text-transform:uppercase;letter-spacing:.12em;color:var(--ink);font-weight:600}
+.b-skills{margin:8px 0 14px;border-top:1px solid var(--line);width:100%}
+.b-skills li{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);font-size:.88rem}
+.b-skills li span:last-child{font-family:var(--mono);font-size:.7rem;color:var(--gray);text-align:right;letter-spacing:.04em;min-width:0;max-width:65%;flex:1;white-space:normal;overflow-wrap:anywhere;-webkit-hyphens:none;hyphens:none}
+.b-link{display:inline-flex;align-items:center;justify-content:space-between;gap:12px;border:1.5px solid var(--ink);padding:12px 18px;min-height:46px;font-size:.76rem;font-weight:600;text-transform:uppercase;letter-spacing:.06em;align-self:flex-start;width:100%;color:var(--ink)}
+@media (min-width:720px){ .b-link{width:auto;min-width:240px;align-self:flex-start} }
+.barber:nth-child(even) .b-link{align-self:flex-end}
+.b-link:hover{background:var(--ink);color:var(--bg)}
+
+/* Botón de reserva por barbero: permitir que el texto se adapte sin salirse. */
+.b-link{min-width:0;max-width:100%;white-space:normal;}
+.b-link-label{display:block;flex:1;min-width:0;overflow-wrap:anywhere;-webkit-hyphens:none;hyphens:none;}
+.b-link>i{flex:0 0 auto;}
+
+.rating-sum{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:20px}
+.rating-sum .big{font-family:var(--serif);font-size:3.4rem;line-height:1;letter-spacing:-.03em;font-weight:700;color:var(--ink)}
+.rating-sum .stars{color:var(--ink);letter-spacing:3px;font-size:1rem}
+.review-list{display:grid;grid-template-columns:1fr;gap:0;border-top:1.5px solid var(--ink)}
+@media (min-width:720px){ .review-list{grid-template-columns:repeat(3,minmax(0,1fr));gap:0} }
+.review-item{min-width:0;display:flex;flex-direction:column;gap:14px;padding:28px 0;border-bottom:1px solid var(--line)}
+@media (min-width:720px){
+  .review-item{padding:32px 24px;border-bottom:none;border-right:1px solid var(--line)}
+  .review-item:last-child{border-right:none;padding-right:0}
+}
+.review-ref{font-family:var(--mono);font-size:.7rem;color:var(--ink);letter-spacing:.08em;font-weight:700}
+.review-body{min-width:0;max-width:100%}
+.review-body blockquote{max-width:100%;overflow-wrap:anywhere;word-break:normal;font-family:var(--sans);font-size:1.2rem;line-height:1.4;letter-spacing:-.01em;margin-bottom:14px;color:var(--ink);font-style:normal;}
+@media (min-width:720px){ .review-body blockquote{font-size:1.4rem} }
+.review-meta{display:flex;flex-direction:column;gap:6px;margin-top:auto}
+.review-stars{font-size:.7rem;letter-spacing:2px;color:var(--ink)}
+/* Reseñas: el nombre del autor puede ocupar varias líneas sin desbordarse ni usar guiones. */
+.review-author{display:block;min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere;word-break:normal;-webkit-hyphens:none;hyphens:none;font-family:var(--mono);font-size:.66rem;text-transform:uppercase;letter-spacing:.08em;color:var(--gray)}
+.review-author strong{display:block;min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere;word-break:normal;-webkit-hyphens:none;hyphens:none;color:var(--ink);font-weight:700}
+.review-actions{display:flex;flex-direction:column;gap:10px;padding-top:28px;border-top:1.5px solid var(--ink);margin-top:12px}
+@media (min-width:720px){ .review-actions{flex-direction:row} }
+.review-actions .btn{flex:1}
+.cta-band{background:var(--ink);color:var(--bg);padding:56px var(--pad);display:grid;grid-template-columns:1fr;gap:28px;position:relative;overflow:hidden}
+@media (min-width:900px){ .cta-band{padding:80px 64px;grid-template-columns:minmax(0,1.4fr) minmax(260px,1fr);align-items:center;gap:56px} }
+.cta-band::before{content:"";position:absolute;right:-40px;bottom:-80px;font-family:var(--serif);font-style:italic;font-weight:900;font-size:clamp(8rem,24vw,20rem);line-height:.75;letter-spacing:-.03em;color:var(--bg);opacity:.08;pointer-events:none;white-space:nowrap}
+.cta-band>*{position:relative;z-index:1;min-width:0}
+.cta-band>div:first-child{min-width:0;max-width:100%}
+.cta-band .h-lg{max-width:100%;overflow-wrap:anywhere;word-break:normal}
+.cta-band p{max-width:100%;overflow-wrap:anywhere}
+.cta-band .meta{color:var(--bg);opacity:.7;display:block;margin-bottom:16px}
+.cta-band .meta::before{content:"◆";margin-right:10px;font-size:.7rem;opacity:.7}
+.cta-band .h-lg{color:var(--bg);letter-spacing:-.02em}
+.cta-band .h-lg .red{color:var(--bg);font-style:italic;opacity:.7}
+.cta-band p{font-family:var(--serif);font-size:1.15rem;line-height:1.4;color:var(--bg);opacity:.8;margin-top:16px}
+.cta-actions{display:flex;flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px;min-width:0;max-width:100%}
+.cta-actions>a{max-width:100%;flex:0 1 auto}
+@media (min-width:900px){ .cta-actions{flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:flex-end} }
+.cta-band .btn-primary{background:var(--bg);color:var(--ink);border-color:var(--bg)}
+.cta-band .btn-primary:hover{background:var(--gray);border-color:var(--gray);color:var(--bg)}
+.cta-band .btn-ghost{border-color:var(--bg);color:var(--bg);opacity:.85}
+.cta-band .btn-ghost:hover{background:var(--bg);color:var(--ink);opacity:1}
+.location-grid{display:grid;grid-template-columns:1fr;gap:32px}
+@media (min-width:920px){ .location-grid{grid-template-columns:1fr 1.15fr;gap:56px;align-items:start} }
+.location-info{display:flex;flex-direction:column;gap:20px}
+.info-cell{padding:18px 0;border-bottom:1px solid var(--line)}
+.info-cell:first-child{padding-top:0}
+.info-cell:last-child{border-bottom:none}
+.info-cell .k{font-family:var(--mono);font-size:.66rem;text-transform:uppercase;letter-spacing:.12em;color:var(--ink);margin-bottom:10px;display:block;font-weight:700}
+.info-cell .v{font-size:1rem;line-height:1.5}
+.info-cell .v strong{font-family:var(--serif);font-weight:700;font-size:1.25rem;display:block;margin-bottom:2px}
+.info-cell .v em{font-style:normal;color:var(--gray);font-size:.88rem}
+.hours-card{background:var(--bg-alt);border:1.5px solid var(--ink);padding:24px;position:relative}
+@media (min-width:920px){ .hours-card{position:sticky;top:84px} }
+.hours-card .k{font-family:var(--mono);font-size:.66rem;text-transform:uppercase;letter-spacing:.12em;color:var(--ink);margin-bottom:14px;display:block;font-weight:700}
+.status{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:.68rem;text-transform:uppercase;letter-spacing:.08em;margin-bottom:8px;font-weight:600}
+.status::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--gray)}
+.status.open{color:var(--ink)}
+.status.open::before{background:var(--ink);box-shadow:0 0 0 3px var(--line)}
+.status.closed{color:var(--gray)}
+.status.closed::before{background:transparent;border:1.5px solid var(--gray)}
+.today-line{font-size:1.05rem;line-height:1.4;margin-bottom:14px}
+.today-line em{font-style:normal;color:var(--gray);font-family:var(--sans);}
+.hours-btn{display:inline-flex;align-items:center;gap:8px;background:none;cursor:pointer;border:1.5px solid var(--ink);color:var(--ink);padding:10px 14px;min-height:42px;font-family:var(--sans);font-size:.72rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+.hours-btn:hover{background:var(--ink);color:var(--bg)}
+.hours-btn i{font-size:.65rem;transition:transform .3s ease}
+.hours-btn[aria-expanded="true"] i{transform:rotate(180deg)}
+.hours-panel{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s ease}
+.hours-panel.open{grid-template-rows:1fr}
+.hours-panel>div{overflow:hidden}
+.hours-list{margin-top:16px;border-top:1.5px solid var(--ink)}
+.hours-list li{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);font-size:.9rem}
+.hours-list .d{font-weight:600}
+.hours-list .h{font-family:var(--mono);font-size:.74rem;color:var(--gray);text-align:right;letter-spacing:.03em}
+.hours-list .today{background:var(--bg);margin:0 -10px;padding-inline:10px}
+.hours-list .today .d::after{content:"HOY";margin-left:8px;font-family:var(--mono);font-size:.55rem;background:var(--ink);color:var(--bg);padding:2px 5px;vertical-align:middle;letter-spacing:.08em;font-weight:700}
+.hours-list .today .h{color:var(--ink)}
+.about-band{background:var(--bg-alt);padding:48px var(--pad);position:relative;overflow:hidden}
+@media (min-width:720px){ .about-band{padding:80px 48px} }
+@media (min-width:600px){.about-band::before{top:50%;font-size:clamp(7rem,18vw,16rem);opacity:.04}}
+@media (min-width:1024px){.about-band::before{font-size:clamp(10rem,16vw,16rem);opacity:.045}}
+.about-inner{max-width:720px;margin:0 auto;text-align:center;position:relative;z-index:1}
+.about-inner .chapter{justify-content:center;margin-bottom:20px}
+.about-inner .h-md{margin-bottom:20px}
+.about-inner p{font-family:var(--serif);font-size:1.2rem;line-height:1.5;color:var(--ink-soft);margin-bottom:16px}
+@media (min-width:720px){ .about-inner p{font-size:1.35rem} }
+/* Nosotros: permitir que los párrafos se adapten al ancho sin guiones automáticos. */
+.about-inner p{min-width:0;max-width:100%;overflow-wrap:anywhere;word-break:normal;-webkit-hyphens:none;hyphens:none;}
+@media (max-width:380px){ .feature-row{grid-template-columns:1fr;max-width:320px} }
+.feature-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:28px auto 0;text-align:center;justify-items:center;max-width:560px}
+.feature{display:flex;align-items:center;justify-content:center;gap:10px;text-align:center;font-family:var(--mono);font-size:.72rem;font-weight:500;text-transform:uppercase;letter-spacing:.06em;color:var(--ink-soft);min-width:0;max-width:100%;overflow-wrap:anywhere}
+.feature::before{content:"◆";color:var(--ink);font-size:.7rem}
+.map-action{display:flex;flex-direction:row;align-items:flex-start;justify-content:flex-start;margin-top:14px}
+.map-cta{display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:var(--bg);padding:12px 18px;min-height:44px;font-size:.72rem;font-weight:600;text-transform:uppercase;letter-spacing:.06em}
+.map-cta:hover{background:var(--gray)}
+
+.footer{background:var(--ink);color:var(--bg);padding:56px var(--pad) 28px;position:relative;overflow:hidden}
+@media (min-width:720px){ .footer{padding:72px 0 28px} }
+.footer::before{content:"";position:absolute;left:-40px;bottom:-60px;font-family:var(--serif);font-style:italic;font-weight:900;font-size:clamp(8rem,24vw,18rem);line-height:.75;letter-spacing:-.03em;color:var(--bg);opacity:.06;pointer-events:none;white-space:nowrap}
+.footer .wrap{position:relative;z-index:1}
+.footer-brand-block{text-align:center;padding-bottom:40px;border-bottom:1px solid var(--line);margin-bottom:40px}
+.footer-brand-mark{width:64px;height:64px;background:var(--bg);color:var(--ink);display:grid;place-items:center;font-size:1.5rem;border-radius:50%;margin:0 auto 20px;overflow:hidden}
+.footer-brand-name{font-family:var(--serif);font-weight:900;font-size:clamp(2.2rem,8vw,4.5rem);line-height:.9;letter-spacing:-.03em;color:var(--bg)}
+.footer-brand-name .amp{font-style:italic;font-weight:400;color:var(--bg)}
+.footer-brand-tag{font-family:var(--mono);font-size:.7rem;text-transform:uppercase;letter-spacing:.24em;color:var(--bg);opacity:.6;margin-top:16px;font-weight:500}
+.footer-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px var(--gutter)}
+@media (min-width:720px){ .footer-grid{grid-template-columns:1.3fr 1fr 1fr 1fr;gap:40px} }
+.footer-brand{grid-column:1/-1}
+@media (min-width:720px){ .footer-brand{grid-column:auto} }
+.footer-brand .logo{margin-bottom:12px;color:var(--bg)}
+.footer-brand .logo-mark{background:var(--bg);color:var(--ink)}
+.footer-brand .logo small{color:var(--bg);opacity:.55}
+.footer-brand p{font-family:var(--serif);font-size:1rem;line-height:1.4;color:var(--bg);opacity:.75;max-width:32ch}
+/* Footer: nombre, eslogan, marca junto al logo y lema se ajustan sin desbordarse ni insertar guiones. */
+.footer-brand-block,.footer-brand-name,.footer-brand-tag,
+.footer-grid,.footer-brand,.footer-brand .logo,.footer-brand .logo>span:not(.logo-mark),
+.footer-brand .logo small,.footer-brand p{min-width:0;max-width:100%;}
+.footer-brand-name,.footer-brand-tag,.footer-brand .logo>span:not(.logo-mark),
+.footer-brand .logo small,.footer-brand p{
+  white-space:normal;
+  overflow-wrap:anywhere;
+  word-break:normal;
+  -webkit-hyphens:none;
+  hyphens:none;
+}
+.footer-brand .logo{width:100%;flex:1 1 auto;}
+.footer-brand .logo>span:not(.logo-mark){flex:1 1 0;line-height:1.15;}
+.footer-brand .logo small{line-height:1.25;}
+
+.footer-col h5{font-family:var(--mono);font-size:.62rem;text-transform:uppercase;color:var(--bg);margin-bottom:12px;letter-spacing:.14em;opacity:.7;font-weight:600}
+.footer-col li{margin-bottom:8px}
+.footer-col a,.link-btn{font-size:.85rem;color:var(--bg);opacity:.75;background:none;border:none;cursor:pointer;padding:0;text-align:left}
+.footer-col a:hover,.link-btn:hover{opacity:1}
+.footer-bottom{margin-top:40px;padding-top:24px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:10px;font-family:var(--mono);font-size:.66rem;color:var(--bg);opacity:.6;text-transform:uppercase;letter-spacing:.08em}
+@media (min-width:720px){ .footer-bottom{flex-direction:row;justify-content:space-between;align-items:center} }
+.legal-links{display:flex;gap:18px;flex-wrap:wrap}
+.legal-links .link-btn{font-family:var(--mono);font-size:.66rem;text-transform:uppercase;letter-spacing:.08em;text-decoration:underline;text-underline-offset:3px}
+
+.modal{position:fixed;inset:0;z-index:200;display:grid;place-items:end center;background:rgba(0,0,0,.7);backdrop-filter:blur(3px);opacity:0;visibility:hidden;transition:opacity .25s ease,visibility .25s}
+.modal.open{opacity:1;visibility:visible}
+@media (min-width:720px){ .modal{place-items:center;padding:20px} }
+.modal-box{background:var(--bg);color:var(--ink);border:1.5px solid var(--ink);width:100%;max-height:92dvh;display:flex;flex-direction:column;transform:translateY(16px);transition:transform .3s ease}
+@media (min-width:720px){ .modal-box{width:min(680px,100%);max-height:calc(100dvh - 40px)} }
+.modal.open .modal-box{transform:none}
+.modal-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:20px 22px 16px;border-bottom:1.5px solid var(--ink)}
+@media (min-width:720px){ .modal-head{padding:26px 30px 20px} }
+.modal-head .meta{display:block;margin-bottom:8px;color:var(--ink)}
+.modal-head h2{font-family:var(--serif);font-size:clamp(1.4rem,4vw,2rem);line-height:1;letter-spacing:-.02em;font-weight:700}
+.modal-close{flex-shrink:0;width:40px;height:40px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);font-size:.95rem;cursor:pointer;border-radius:50%}
+.modal-close:hover{background:var(--ink);color:var(--bg)}
+.modal-body{padding:22px;overflow-y:auto;-webkit-overflow-scrolling:touch}
+@media (min-width:720px){ .modal-body{padding:26px 30px 30px} }
+.modal-body h3{font-family:var(--serif);font-size:1.1rem;margin:20px 0 8px;line-height:1.2;font-weight:700}
+.modal-body h3:first-child{margin-top:0}
+.modal-body p,.modal-body li{font-size:.92rem;line-height:1.6;color:var(--ink-soft)}
+.modal-body ul{margin:6px 0 0}
+.modal-body li{padding-left:16px;position:relative;margin-bottom:4px}
+.modal-body li::before{content:"◆";position:absolute;left:0;color:var(--ink);font-size:.65rem;top:2px}
+.modal-body a,.modal-body .inline-link{color:var(--ink);text-decoration:underline;text-underline-offset:3px;background:none;border:none;cursor:pointer;font-size:inherit;font-family:inherit}
+.modal-foot{padding:14px 22px;border-top:1px solid var(--line);display:flex;justify-content:flex-end}
+@media (min-width:720px){ .modal-foot{padding:16px 30px} }
+.modal-foot .btn{width:100%}
+@media (min-width:720px){ .modal-foot .btn{width:auto} }
+.form-row{margin-bottom:16px}
+.form-row label,.form-row .lab{display:block;font-family:var(--mono);font-size:.66rem;text-transform:uppercase;letter-spacing:.1em;color:var(--gray);margin-bottom:8px;font-weight:500}
+.form-row input[type=text],.form-row textarea{width:100%;background:transparent;color:var(--ink);border:1.5px solid var(--ink);padding:12px 14px;font-family:var(--sans);font-size:1rem;border-radius:0}
+.form-row textarea{min-height:110px;resize:vertical}
+.form-row input:focus,.form-row textarea:focus{outline:2px solid var(--ink);outline-offset:2px;border-color:var(--ink)}
+.star-pick{display:flex;gap:2px}
+.star-pick button{background:none;border:none;font-size:1.8rem;line-height:1;color:var(--line);cursor:pointer;padding:4px;min-width:40px;min-height:44px}
+.star-pick button.on{color:var(--ink)}
+.check{display:flex;gap:10px;align-items:flex-start;font-size:.84rem;line-height:1.5;color:var(--ink-soft)}
+.check input{margin-top:3px;accent-color:var(--ink);width:18px;height:18px;flex-shrink:0}
+.form-err{color:var(--ink);font-size:.8rem;min-height:1.2em;margin-bottom:10px;font-weight:600}
+.thanks{text-align:center;padding:24px 0}
+.thanks i{font-size:2.4rem;color:var(--ink);margin-bottom:14px}
+.thanks h3{font-size:1.4rem;margin:0 0 8px}
+[hidden]{display:none!important}
+.lightbox{position:fixed;inset:0;z-index:300;background:rgba(0,0,0,.96);display:grid;grid-template-rows:auto 1fr auto;opacity:0;visibility:hidden;transition:opacity .25s ease,visibility .25s;color:#fafafa;touch-action:pan-y}
+.lightbox.open{opacity:1;visibility:visible}
+.lb-top,.lb-bottom{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 18px;font-family:var(--mono);font-size:.7rem;text-transform:uppercase;letter-spacing:.1em}
+.lb-stage{position:relative;display:grid;place-items:center;min-height:0;padding:0 56px}
+.lb-stage img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;user-select:none;filter:grayscale(1) contrast(1.05)}
+.lb-btn{width:44px;height:44px;border:1.5px solid #fafafa;background:transparent;color:#fafafa;font-size:.95rem;cursor:pointer;display:grid;place-items:center;flex-shrink:0;border-radius:50%}
+.lb-btn:hover{background:#fafafa;color:#0a0a0a}
+.lb-prev,.lb-next{position:absolute;top:50%;transform:translateY(-50%)}
+.lb-prev{left:6px}.lb-next{right:6px}
+@media (max-width:640px){
+  .lb-stage{padding:0 6px}
+  .lb-prev,.lb-next{top:auto;bottom:-60px;transform:none}
+  .lb-bottom{padding-bottom:16px;justify-content:center;min-height:60px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}
+}
+
+/* ============================================================
+   MODAL RESERVA — Brand Monument
+   ============================================================ */
+.res-modal{
+  position:fixed;inset:0;z-index:400;
+  display:grid;place-items:end center;
+  background:rgba(0,0,0,.72);backdrop-filter:blur(4px);
+  opacity:0;visibility:hidden;
+  transition:opacity .25s ease,visibility .25s;
+  overscroll-behavior:contain;
+}
+.res-modal.open{opacity:1;visibility:visible}
+@media (min-width:720px){ .res-modal{place-items:center;padding:16px} }
+.res-box{
+  background:var(--bg);color:var(--ink);
+  border:1.5px solid var(--ink);
+  width:100%;
+  height:94dvh;height:94svh;max-height:94dvh;
+  display:flex;flex-direction:column;
+  transform:translateY(20px);
+  transition:transform .3s ease;
+  overflow:hidden;
+}
+@media (min-width:720px){
+  .res-box{width:min(720px,100%);height:auto;max-height:calc(100dvh - 32px);min-height:520px}
+}
+.res-modal.open .res-box{transform:none}
+.res-modal *,.res-modal *::before,.res-modal *::after{transition:none}
+.res-modal .res-close,
+.res-modal .res-back,
+.res-modal .res-next,
+.res-modal .res-step,
+.res-modal .res-cal-nav,
+.res-modal .res-time,
+.res-modal .res-svc,
+.res-modal .res-barber,
+.res-modal .res-cal-day{
+  transition:border-color .15s ease, background-color .15s ease, color .15s ease, opacity .2s ease;
+}
+.res-head{
+  display:flex;justify-content:space-between;align-items:flex-start;
+  gap:12px;padding:16px 18px 12px;
+  border-bottom:1.5px solid var(--ink);flex-shrink:0;
+}
+@media (min-width:720px){ .res-head{padding:22px 26px 16px;gap:16px} }
+.res-head .res-titles{min-width:0;flex:1}
+.res-head .res-eyebrow{
+  display:block;font-family:var(--mono);font-size:.6rem;
+  text-transform:uppercase;letter-spacing:.14em;
+  color:var(--gray);margin-bottom:6px;font-weight:500;
+}
+@media (min-width:720px){ .res-head .res-eyebrow{font-size:.64rem;margin-bottom:8px} }
+.res-head h2{
+  font-family:var(--serif);
+  font-size:clamp(1.15rem,4.5vw,1.6rem);
+  line-height:1.1;letter-spacing:-.02em;font-weight:700;
+  overflow-wrap:break-word;word-break:break-word;
+}
+@media (min-width:720px){ .res-head h2{font-size:clamp(1.35rem,3vw,1.85rem)} }
+.res-close{
+  flex-shrink:0;width:38px;height:38px;
+  border:1.5px solid var(--ink);background:transparent;color:var(--ink);
+  font-size:.85rem;cursor:pointer;display:grid;place-items:center;
+  border-radius:50%;
+}
+@media (min-width:720px){ .res-close{width:42px;height:42px;font-size:.95rem} }
+.res-close:hover{background:var(--ink);color:var(--bg)}
+.res-steps{
+  display:flex;align-items:center;justify-content:center;
+  gap:6px;padding:12px 16px;
+  border-bottom:1px solid var(--line);
+  flex-shrink:0;overflow-x:auto;scrollbar-width:none;
+}
+.res-steps::-webkit-scrollbar{display:none}
+@media (min-width:720px){ .res-steps{padding:12px 26px;gap:8px;justify-content:center} }
+.res-step{
+  display:inline-flex;align-items:center;gap:6px;
+  font-family:var(--mono);font-size:.6rem;text-transform:uppercase;
+  letter-spacing:.08em;color:var(--gray);white-space:nowrap;
+  padding:4px 6px;border:none;background:transparent;cursor:pointer;
+  flex-shrink:0;
+}
+.res-step .n{
+  display:inline-grid;place-items:center;
+  width:22px;height:22px;border-radius:50%;
+  border:1.5px solid var(--gray);background:transparent;
+  font-family:var(--sans);font-style:normal;font-weight:700;
+  font-size:.68rem;color:var(--gray);line-height:1;
+  flex-shrink:0;
+  transition:background-color .15s ease,border-color .15s ease,color .15s ease;
+}
+.res-step .lbl{display:none}
+@media (min-width:720px){
+  .res-step{padding:4px 8px;gap:8px;font-size:.66rem}
+  .res-step .lbl{display:inline}
+}
+.res-step.active{color:var(--ink)}
+.res-step.active .n{border-color:var(--ink);color:var(--ink)}
+.res-step.done{color:var(--ink)}
+.res-step.done .n{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.res-step:disabled{cursor:not-allowed;opacity:.35}
+.res-step.active:disabled{opacity:1;cursor:pointer}
+.res-steps .sep{flex-shrink:0;width:10px;height:1px;background:var(--line)}
+@media (min-width:720px){ .res-steps .sep{width:14px} }
+.res-body{
+  padding:16px 18px 20px;
+  overflow-y:auto;-webkit-overflow-scrolling:touch;
+  flex:1 1 auto;min-height:0;
+  overscroll-behavior:contain;
+}
+@media (min-width:720px){ .res-body{padding:20px 26px 24px} }
+.res-pane{display:none}
+.res-pane.active{display:block;animation:resFade .22s ease}
+@keyframes resFade{from{opacity:0}to{opacity:1}}
+.res-lead{
+  font-family:var(--sans);font-style:normal;font-size:.92rem;
+  color:var(--gray);line-height:1.5;margin-bottom:14px;font-weight:400;
+}
+@media (min-width:720px){ .res-lead{font-size:1rem;margin-bottom:16px} }
+
+/* SERVICIOS */
+.res-svc-list{display:flex;flex-direction:column;gap:8px}
+.res-svc{
+  display:grid;grid-template-columns:52px 1fr auto;
+  gap:12px;align-items:center;padding:10px;
+  border:1.5px solid var(--line);
+  background:var(--bg);cursor:pointer;text-align:left;
+  font-family:inherit;color:inherit;width:100%;
+}
+@media (min-width:520px){ .res-svc{grid-template-columns:60px 1fr auto;gap:14px;padding:12px} }
+.res-svc:hover{border-color:var(--ink)}
+.res-svc.res-svc[aria-pressed="true"],
+.res-svc.res-svc[aria-pressed="true"]:hover{
+  border-color:var(--ink);background:var(--bg-alt);color:var(--ink);
+}
+.res-svc-img{
+  width:52px;height:52px;overflow:hidden;
+  border:1px solid var(--line);background:var(--bg-alt);flex-shrink:0;
+}
+@media (min-width:520px){ .res-svc-img{width:60px;height:60px} }
+.res-svc-img img{width:100%;height:100%;object-fit:cover;filter:var(--img-filter)}
+.res-svc-info{min-width:0;max-width:100%;overflow:visible}
+.res-svc-name{
+  font-family:var(--serif);font-size:.95rem;line-height:1.2;font-weight:700;
+  letter-spacing:-.01em;margin-bottom:3px;display:block;color:var(--ink);
+  min-width:0;max-width:100%;white-space:normal;overflow:visible;
+  overflow-wrap:anywhere;word-break:normal;-webkit-hyphens:none;hyphens:none;
+}
+@media (min-width:520px){ .res-svc-name{font-size:1.05rem} }
+.res-svc-desc{
+  display:block;min-width:0;max-width:100%;
+  font-size:.72rem;color:var(--gray);line-height:1.4;
+  white-space:normal;overflow:visible;text-overflow:clip;
+  overflow-wrap:anywhere;word-break:normal;-webkit-hyphens:none;hyphens:none;
+}
+@media (min-width:520px){ .res-svc-desc{font-size:.76rem} }
+.res-svc-meta{text-align:right;flex-shrink:0;min-width:48px}
+.res-svc-price{
+  font-family:var(--serif);font-size:1rem;line-height:1;font-weight:700;
+  letter-spacing:-.01em;display:block;color:var(--ink);
+}
+@media (min-width:520px){ .res-svc-price{font-size:1.1rem} }
+.res-svc-dur{
+  font-family:var(--mono);font-size:.56rem;color:var(--gray);
+  text-transform:uppercase;letter-spacing:.08em;display:block;margin-top:4px;
+}
+
+/* BARBEROS */
+.res-barbers{display:grid;grid-template-columns:1fr;gap:8px}
+@media (min-width:520px){ .res-barbers{grid-template-columns:1fr 1fr;gap:10px} }
+.res-barber{
+  display:grid;grid-template-columns:52px 1fr;gap:12px;align-items:center;
+  padding:10px;border:1.5px solid var(--line);background:var(--bg);
+  cursor:pointer;text-align:left;font-family:inherit;color:inherit;min-width:0;
+}
+@media (min-width:520px){ .res-barber{grid-template-columns:56px 1fr;gap:12px;padding:12px} }
+.res-barber:hover{border-color:var(--ink)}
+.res-barber.res-barber[aria-pressed="true"],
+.res-barber.res-barber[aria-pressed="true"]:hover{
+  border-color:var(--ink);background:var(--bg-alt);color:var(--ink);
+}
+.res-barber-img{
+  width:52px;height:52px;overflow:hidden;
+  border:1px solid var(--line);background:var(--bg-alt);flex-shrink:0;
+  border-radius:50%;
+}
+@media (min-width:520px){ .res-barber-img{width:56px;height:56px} }
+.res-barber-img img{width:100%;height:100%;object-fit:cover;filter:var(--img-filter)}
+.res-barber-info{min-width:0;max-width:100%;overflow:visible}
+.res-barber-name{
+  font-family:var(--serif);font-size:.92rem;line-height:1.2;font-weight:700;
+  letter-spacing:-.01em;margin-bottom:3px;display:block;color:var(--ink);
+  min-width:0;max-width:100%;white-space:normal;overflow:visible;
+  overflow-wrap:anywhere;word-break:normal;-webkit-hyphens:none;hyphens:none;
+}
+@media (min-width:520px){ .res-barber-name{font-size:1rem} }
+.res-barber-role{
+  display:block;min-width:0;max-width:100%;
+  font-family:var(--mono);font-size:.56rem;color:var(--gray);
+  text-transform:uppercase;letter-spacing:.08em;line-height:1.4;
+  white-space:normal;overflow:visible;overflow-wrap:anywhere;
+  word-break:normal;-webkit-hyphens:none;hyphens:none;
+}
+@media (min-width:520px){ .res-barber-role{font-size:.6rem} }
+.res-barber-specialty{
+  display:block;margin-top:4px;font-family:var(--sans);font-size:.68rem;
+  line-height:1.4;color:var(--ink);min-width:0;max-width:100%;
+  white-space:normal;overflow:visible;overflow-wrap:anywhere;
+  word-break:normal;-webkit-hyphens:none;hyphens:none;
+}
+.res-barber-specialty span{font-family:var(--mono);font-size:.56rem;color:var(--gray);
+  text-transform:uppercase;letter-spacing:.06em}
+
+/* CALENDARIO */
+.res-cal{border:1.5px solid var(--line);padding:10px;background:var(--bg)}
+@media (min-width:720px){ .res-cal{padding:14px} }
+.res-cal-head{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:10px;margin-bottom:10px;
+}
+.res-cal-title{min-width:0;flex:1}
+.res-cal-title #resCalMonth{
+  font-family:var(--serif);font-size:1rem;line-height:1;font-weight:700;
+  letter-spacing:-.01em;display:block;color:var(--ink);
+}
+.res-cal-title small{
+  display:block;font-family:var(--mono);font-size:.56rem;
+  color:var(--gray);text-transform:uppercase;letter-spacing:.1em;
+  margin-top:4px;font-weight:400;
+}
+.res-cal-nav{
+  width:32px;height:32px;border:1.5px solid var(--ink);
+  background:transparent;color:var(--ink);cursor:pointer;font-size:.7rem;
+  display:grid;place-items:center;flex-shrink:0;border-radius:50%;
+}
+.res-cal-nav:hover:not(:disabled){background:var(--ink);color:var(--bg)}
+.res-cal-nav:disabled{opacity:.3;cursor:not-allowed}
+.res-cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:2px}
+@media (min-width:720px){ .res-cal-grid{gap:4px} }
+.res-cal-dow{
+  font-family:var(--mono);font-size:.55rem;color:var(--gray);
+  text-transform:uppercase;letter-spacing:.05em;padding:4px 0;text-align:center;
+}
+.res-cal-day{
+  min-height:36px;border:1px solid transparent;background:transparent;
+  font-family:var(--sans);font-size:.82rem;font-weight:500;
+  color:var(--ink);cursor:pointer;display:grid;place-items:center;padding:0;
+}
+@media (min-width:720px){ .res-cal-day{min-height:40px;font-size:.86rem} }
+.res-cal-day:hover:not(:disabled){
+  border-color:var(--ink);background:var(--bg-alt);
+}
+.res-cal-day:disabled{color:var(--line);cursor:not-allowed;opacity:.55}
+.res-cal-day.empty{visibility:hidden;pointer-events:none}
+.res-cal-day.res-cal-day.sel,
+.res-cal-day.res-cal-day.sel:hover:not(:disabled),
+.res-cal-day.res-cal-day.sel:focus,
+.res-cal-day.res-cal-day.sel:active{
+  background:var(--ink);color:var(--bg);border-color:var(--ink);outline:none;
+}
+.res-cal-day.today:not(.sel){
+  outline:1.5px dashed var(--gray);outline-offset:-3px;
+}
+
+/* SLOTS HORA */
+.res-times{margin-top:14px}
+@media (min-width:720px){ .res-times{margin-top:16px} }
+.res-times .res-subtitle{
+  font-family:var(--mono);font-size:.6rem;text-transform:uppercase;
+  letter-spacing:.12em;color:var(--gray);margin-bottom:8px;display:block;
+}
+.res-times-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+@media (min-width:520px){ .res-times-grid{grid-template-columns:repeat(4,1fr);gap:8px} }
+@media (min-width:720px){ .res-times-grid{grid-template-columns:repeat(6,1fr)} }
+.res-time{
+  min-height:40px;padding:8px 4px;
+  border:1.5px solid var(--line);background:var(--bg);
+  font-family:var(--sans);font-size:.78rem;font-weight:500;
+  color:var(--ink);cursor:pointer;
+}
+.res-time:hover{border-color:var(--ink)}
+.res-time.res-time.sel,
+.res-time.res-time.sel:hover{
+  background:var(--ink);color:var(--bg);border-color:var(--ink);
+}
+.res-times-empty{
+  font-family:var(--sans);font-style:normal;font-size:.88rem;
+  color:var(--gray);padding:12px 0;text-align:center;
+}
+
+/* DATOS */
+.res-fields{display:flex;flex-direction:column;gap:12px}
+.res-field label{
+  display:block;font-family:var(--mono);font-size:.6rem;
+  text-transform:uppercase;letter-spacing:.1em;color:var(--gray);
+  margin-bottom:6px;font-weight:500;
+}
+.res-field label .req{color:var(--ink);margin-left:2px}
+.res-field label .opt{
+  color:var(--gray);font-style:normal;text-transform:none;
+  letter-spacing:0;font-family:var(--sans);
+}
+.res-field input,.res-field textarea{
+  width:100%;background:transparent;color:var(--ink);
+  border:1.5px solid var(--ink);padding:12px 14px;
+  font-family:var(--sans);font-size:16px;border-radius:0;line-height:1.4;
+}
+.res-field textarea{min-height:80px;resize:vertical}
+.res-field input:focus,.res-field textarea:focus{
+  outline:2px solid var(--ink);outline-offset:2px;
+}
+
+/* RESUMEN */
+.res-summary{display:flex;flex-direction:column;border-top:1.5px solid var(--ink)}
+.res-summary-row{
+  display:grid;grid-template-columns:1fr auto;gap:2px 12px;align-items:start;
+  padding:12px 0;border-bottom:1px solid var(--line);
+  background:none;border-left:none;border-right:none;border-top:none;
+  font-family:inherit;color:inherit;text-align:left;cursor:pointer;width:100%;
+}
+.res-summary-row:hover{padding-left:4px}
+.res-summary-row .k{
+  font-family:var(--mono);font-size:.58rem;color:var(--gray);
+  text-transform:uppercase;letter-spacing:.1em;grid-column:1/-1;margin-bottom:2px;
+}
+.res-summary-row .v{
+  font-family:var(--sans);font-size:.9rem;line-height:1.35;
+  color:var(--ink);word-break:break-word;
+}
+.res-summary-row .v small{
+  display:block;font-size:.72rem;color:var(--gray);margin-top:3px;line-height:1.35;
+}
+.res-summary-row .v .extra{
+  display:block;color:var(--ink);font-family:var(--mono);
+  font-size:.66rem;letter-spacing:.06em;text-transform:uppercase;margin-top:4px;
+}
+.res-summary-row .edit{
+  font-family:var(--mono);font-size:.58rem;color:var(--ink);
+  text-transform:uppercase;letter-spacing:.08em;
+  text-decoration:underline;text-underline-offset:3px;
+  grid-row:2;grid-column:2;justify-self:end;align-self:center;white-space:nowrap;
+}
+
+/* FOOTER */
+.res-foot{
+  display:flex;gap:8px;padding:12px 18px;
+  padding-bottom:calc(12px + env(safe-area-inset-bottom, 0px));
+  border-top:1.5px solid var(--ink);background:var(--bg);flex-shrink:0;
+}
+@media (min-width:720px){ .res-foot{padding:14px 26px;gap:10px} }
+.res-foot button{
+  min-height:46px;padding:10px 14px;
+  font-family:var(--sans);font-size:.72rem;font-weight:600;
+  text-transform:uppercase;letter-spacing:.06em;cursor:pointer;
+  border:1.5px solid var(--ink);
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;
+}
+@media (min-width:720px){
+  .res-foot button{min-height:48px;font-size:.78rem;padding:12px 18px}
+}
+.res-foot .res-back{background:transparent;color:var(--ink);flex:0 0 auto}
+.res-foot .res-back:hover{background:var(--ink);color:var(--bg)}
+.res-foot .res-next{background:var(--ink);color:var(--bg);flex:1 1 auto}
+.res-foot .res-next:hover{opacity:.85}
+.res-foot .res-next:disabled{opacity:.4;cursor:not-allowed}
+.res-foot .res-next.res-final{background:var(--ink);color:var(--bg)}
+.res-err{color:var(--ink);font-size:.8rem;font-weight:600;min-height:1em;margin-top:2px}
+
+.res-success{
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  text-align:center;gap:18px;padding:28px 12px;min-height:320px;
+}
+.res-success .ok-icon{
+  width:64px;height:64px;border:2px solid var(--ink);border-radius:50%;
+  display:grid;place-items:center;font-size:1.8rem;color:var(--ink);
+}
+.res-success h3{
+  font-family:var(--serif);font-size:1.35rem;line-height:1.1;font-weight:700;
+  letter-spacing:-.02em;
+}
+.res-success .id-badge{
+  font-family:var(--mono);font-size:.95rem;letter-spacing:.14em;
+  border:1.5px dashed var(--ink);padding:10px 16px;background:var(--bg-alt);
+  font-weight:500;color:var(--ink);
+}
+.res-success-note{
+  font-family:var(--sans);font-size:.85rem;line-height:1.55;
+  color:var(--gray);max-width:40ch;text-align:center;margin:0 auto;
+}
+.res-success .res-wa-btn{
+  margin-top:4px;
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  width:100%;max-width:340px;
+  min-height:48px;padding:12px 18px;
+  font-family:var(--sans);font-size:.8rem;font-weight:600;
+  text-transform:uppercase;letter-spacing:.06em;cursor:pointer;
+  border:1.5px solid var(--ink);background:var(--ink);color:var(--bg);
+  transition:opacity .2s ease;
+}
+.res-success .res-wa-btn:hover{opacity:.85}
+.res-success .res-wa-btn i{font-size:1rem}
+@media (max-height:520px) and (orientation:landscape){
+  .res-modal{place-items:center;padding:8px}
+  .res-box{height:auto;max-height:calc(100dvh - 16px);width:min(560px,100%)}
+  .res-head{padding:10px 16px}
+  .res-steps{padding:8px 16px}
+  .res-body{padding:10px 16px 14px}
+  .res-foot{padding:8px 16px;padding-bottom:calc(8px + env(safe-area-inset-bottom, 0px))}
+}
+
+/* Marcas de agua editoriales para todas las secciones */
+.watermark-section{position:relative;isolation:isolate;overflow:hidden}
+.watermark-section::before{
+  content:attr(data-watermark);
+  position:absolute;
+  z-index:0;
+  right:clamp(10px,3vw,42px);
+  left:auto;
+  top:clamp(30px,7vw,64px);
+  transform:none;
+  max-width:calc(100% - 20px);
+  overflow:hidden;
+  font-family:var(--serif);
+  font-style:normal;
+  font-weight:900;
+  font-size:clamp(2.8rem,13vw,9rem);
+  line-height:.82;
+  letter-spacing:-.055em;
+  white-space:nowrap;
+  color:var(--ink);
+  opacity:.035;
+  pointer-events:none;
+  user-select:none;
+  text-transform:uppercase}
+.watermark-section>.wrap,
+.watermark-section>.about-inner,
+.watermark-section>.cta-actions,
+.watermark-section>div{position:relative;z-index:1}
+#reservar.watermark-section::before,
+#footer.watermark-section::before{
+  color:var(--bg);
+  opacity:.055;
+  left:auto;
+  right:clamp(10px,3vw,42px);
+  transform:none;
+  top:auto;
+  bottom:clamp(18px,5vw,54px);
+  font-size:clamp(3.1rem,14vw,10rem);
+}
+#reservar.watermark-section::before{top:50%;bottom:auto;transform:translateY(-50%)}
+#datos.watermark-section::before{left:50%;right:auto;top:50%;transform:translate(-50%,-50%);font-size:clamp(4rem,20vw,15rem);opacity:.035}
+#ubicacion.watermark-section::before{top:clamp(26px,5vw,48px);font-size:clamp(2.6rem,11vw,8rem)}
+#acerca.watermark-section::before{top:clamp(20px,4vw,44px);font-size:clamp(3.2rem,15vw,11rem);opacity:.035}
+@media (max-width:380px){
+  .watermark-section::before{right:8px;font-size:clamp(2.4rem,12vw,3.1rem);opacity:.025}
+  #datos.watermark-section::before{left:50%;right:auto}
+  #reservar.watermark-section::before,#footer.watermark-section::before{right:8px;font-size:clamp(2.6rem,12vw,3.5rem)}
+}
+@media (min-width:700px){
+  .watermark-section::before{top:44px;font-size:clamp(5rem,11vw,8rem);opacity:.045}
+  #datos.watermark-section::before{top:50%;font-size:clamp(8rem,17vw,15rem)}
+  #reservar.watermark-section::before,#footer.watermark-section::before{bottom:30px;font-size:clamp(7rem,12vw,10rem)}
+}
+@media (min-width:1200px){
+  .watermark-section::before{font-size:clamp(7rem,9vw,9rem)}
+}
+
+/* Ubicación y contacto: proteger datos largos (dirección y correo) en pantallas estrechas. */
+.location-grid{grid-template-columns:minmax(0,1fr)}
+.location-info,.info-cell,.info-cell .v{min-width:0;max-width:100%}
+@media (min-width:920px){.location-grid{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}}
+.info-cell .v,.info-cell .v a,.info-cell .v strong,.info-cell .v em{
+  overflow-wrap:anywhere;
+  word-break:normal;
+  -webkit-hyphens:none;
+  hyphens:none;
+}
+
+/* Header: el bloque de marca cede espacio; navegación y acciones conservan su sitio. */
+.header-inner{min-width:0;}
+.header-inner>.logo{min-width:0;max-width:100%;}
+.header-inner>.logo>span:not(.logo-mark){min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere;word-break:normal;-webkit-hyphens:none;hyphens:none;}
+.header-inner>.logo>span:not(.logo-mark) small{min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere;word-break:normal;-webkit-hyphens:none;hyphens:none;}
+.header-tools{flex:0 0 auto;white-space:nowrap;}
+@media (max-width:719px){
+  .header-inner{gap:8px;}
+  .header-inner>.logo{flex:1 1 0;max-width:calc(100% - 48px);}
+  .header-inner>.logo>span:not(.logo-mark){flex:1 1 0;}
+}
+@media (min-width:720px) and (max-width:919px){
+  .header-inner{gap:10px;}
+  .header-inner>.logo{flex:1 1 0;max-width:calc(100% - 150px);}
+  .header-inner>.logo>span:not(.logo-mark){flex:1 1 0;}
+}
+@media (min-width:920px){
+  .header-inner{gap:clamp(12px,2vw,28px);}
+  .header-inner>.logo{flex:0 1 27%;max-width:27%;}
+  .header-inner>.logo>span:not(.logo-mark){flex:1 1 0;}
+  .header-inner>.nav{flex:1 1 0;min-width:0;justify-content:center;gap:clamp(12px,2vw,28px);}
+}
+
+
+/* Footer: la marca y el copyright no deben empujar los enlaces legales. */
+.footer-brand-block,
+.footer-brand-name,
+.footer-brand-tag,
+.footer-bottom,
+.footer-bottom > span,
+.footer-bottom .legal-links{
+  min-width:0;
+  max-width:100%;
+}
+.footer-brand-name,
+.footer-brand-tag,
+.footer-bottom > span{
+  white-space:normal;
+  overflow-wrap:anywhere;
+  word-break:normal;
+  -webkit-hyphens:none;
+  hyphens:none;
+}
+.footer-bottom > span{flex:1 1 0;}
+.footer-bottom .legal-links{flex:0 1 auto;justify-content:flex-end;}
+.footer-bottom .legal-links .link-btn{white-space:normal;overflow-wrap:anywhere;word-break:normal;min-width:0;-webkit-hyphens:none;hyphens:none;}
+@media (min-width:720px){
+  .footer-bottom{gap:16px;}
+  .footer-bottom > span{max-width:55%;}
+  .footer-bottom .legal-links{max-width:45%;}
+}
+
+</style>
+<script>
+(function(){
+  function setBarberFavicon(url){
+    let link=document.querySelector('link[rel~="icon"]');
+    if(!link){link=document.createElement('link');link.rel='icon';document.head.appendChild(link);}
+    const value=String(url||'').trim();
+    if(/^https?:\/\//i.test(value)){link.href=value;link.removeAttribute('type');}
+    else {
+      link.href='data:image/svg+xml,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#171717"/><path d="M18 15l28 34M46 15L18 49" stroke="#fff" stroke-width="5" stroke-linecap="round"/><circle cx="18" cy="15" r="6" fill="none" stroke="#fff" stroke-width="4"/><circle cx="46" cy="15" r="6" fill="none" stroke="#fff" stroke-width="4"/></svg>');
+      link.type='image/svg+xml';
+    }
+  }
+  window.setBarberFavicon=setBarberFavicon;
+})();
+</script>
+</head>
+<body>
+
+<header class="header" id="header">
+  <div class="header-inner">
+    <a href="#" class="logo">
+      <span class="logo-mark" aria-hidden="true"></span>
+      <span>Barbería<small>Barbería</small></span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="#servicios">Servicios</a>
+      <a href="#galeria">Galería</a>
+      <a href="#barberos">Barberos</a>
+      <a href="#resenas">Reseñas</a>
+      <a href="#ubicacion">Ubicación</a>
+      <a href="#acerca">Nosotros</a>
+    </nav>
+    <div class="header-tools">
+      <a href="#reservar" class="header-cta" data-res-book="start">Reservar <i class="fas fa-arrow-right"></i></a>
+      <button class="burger" id="burger" aria-label="Menú" aria-expanded="false"><i class="fas fa-bars"></i></button>
+    </div>
+  </div>
+</header>
+
+<section class="hero-monument" id="hero">
+  <div class="wrap">
+    <div class="hero-top">
+      <div class="brand-mark-hero" aria-hidden="true"></div>
+      <h1 class="brand-name"><span class="line-1"></span><span class="line-2"></span></h1>
+      <span class="brand-tagline"></span>
+      <div class="brand-rule"></div>
+      <p class="hero-subtitle">El arte del corte <span class="accent">hecho a mano.</span></p>
+      <p class="hero-lead">Un espacio dedicado al cuidado personal, el oficio y la atención al detalle.</p>
+      <div class="hero-actions">
+        <a href="#reservar" class="btn btn-primary btn-block" data-res-book="start">Reserva tu cita <i class="fas fa-arrow-right"></i></a>
+        <a href="#servicios" class="btn btn-ghost btn-block">Ver servicios</a>
+      </div>
+    </div>
+  </div>
+  <div class="hero-image-full" hidden>
+    <img alt="">
+    <span class="caption" hidden></span>
+  </div>
+</section>
+
+<section class="intro-band">
+  <div class="wrap">
+    <span class="meta">01 / Introducción</span>
+    <p class="lead intro-eyebrow" hidden></p>
+  </div>
+</section>
+
+<section class="data-monument watermark-section" id="datos" data-watermark="DATOS">
+  <div class="wrap">
+    <div class="data-grid" id="dataGrid"></div>
+  </div>
+</section>
+
+<section class="section section-watermark watermark-section" id="servicios" data-mark="Oficio" data-watermark="OFICIO">
+  <div class="wrap">
+    <div class="chapter">02 / Servicios</div>
+    <div class="section-head">
+      <h2 class="serif h-lg">Nuestra especialidad</h2>
+    </div>
+    <p class="meta svc-hint">Elige un servicio y pulsa «Reservar» para agendar tu cita</p>
+    <div class="svc-list" id="svcList"></div>
+  </div>
+</section>
+
+<section class="section section-watermark watermark-section" id="galeria" data-mark="Detalles" data-watermark="DETALLES">
+  <div class="wrap">
+    <div class="chapter">03 / Galería</div>
+    <div class="section-head">
+      <h2 class="serif h-lg">El trabajo habla</h2>
+    </div>
+    <div class="gallery" id="galleryGrid"></div>
+  </div>
+</section>
+
+<section class="section section-watermark watermark-section" id="barberos" data-mark="Manos" data-watermark="MAESTRÍA">
+  <div class="wrap">
+    <div class="chapter">04 / Barberos</div>
+    <div class="section-head">
+      <h2 class="serif h-lg">Manos que dominan el oficio</h2>
+    </div>
+    <div class="barbers" id="barbersGrid"></div>
+  </div>
+</section>
+
+<section class="section section-watermark watermark-section" id="resenas" data-mark="Voces" data-watermark="VOCES">
+  <div class="wrap">
+    <div class="chapter">05 / Reseñas</div>
+    <div class="section-head">
+      <h2 class="serif h-lg">Lo que dicen ellos</h2>
+      <div class="rating-sum" aria-live="polite">
+        <span class="big serif"></span>
+        <span class="stars"></span>
+        <span class="meta">Valoración media</span>
+      </div>
+    </div>
+    <div class="review-list" id="reviewList"></div>
+    <div class="review-actions review-google-actions">
+      <a class="btn btn-primary" id="reviewWriteLink" href="#" target="_blank" rel="noopener noreferrer" hidden><i class="fas fa-pen"></i> Dejar una reseña</a>
+      <a class="btn btn-ghost" id="reviewAllLink" href="#" target="_blank" rel="noopener noreferrer" hidden><i class="fas fa-arrow-up-right-from-square"></i> Ver todas en Google</a>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band watermark-section" id="reservar" data-watermark="">
+  <div>
+    <span class="meta">06 / Reserva</span>
+    <h2 class="serif h-lg">Tu próximo corte empieza <span class="red">aquí.</span></h2>
+    <p>Reserva en menos de un minuto. Elige tu servicio y tu hora.</p>
+  </div>
+  <div class="cta-actions">
+    <a href="#" class="btn btn-primary" data-res-book="start">Reservar ahora <i class="fas fa-arrow-right"></i></a>
+    <a href="" class="btn btn-ghost" data-cta-phone hidden><i class="fas fa-phone"></i> Llamar</a>
+  </div>
+</section>
+
+<section class="section watermark-section" id="ubicacion" data-watermark="ENCUÉNTRANOS">
+  <div class="wrap">
+    <div class="chapter">07 / Ubicación · Nosotros</div>
+    <div class="section-head">
+      <h2 class="serif h-lg">Dónde encontrarnos</h2>
+      <p class="body" style="margin-top:12px;max-width:44ch" hidden></p>
+    </div>
+    <div class="location-grid">
+      <div class="location-info">
+        <div class="info-cell" hidden>
+          <span class="k">Dirección</span>
+          <div class="v"></div>
+          <div class="map-action" hidden>
+            <a href="#" class="map-cta"><i class="fas fa-map-location-dot"></i> Abrir en mapa</a>
+          </div>
+        </div>
+        <div class="info-cell" hidden>
+          <span class="k">Contacto</span>
+          <div class="v"></div>
+        </div>
+      </div>
+      <div class="hours-card" id="horario">
+        <span class="k">Horario</span>
+        <div id="statusBadge" class="status" aria-live="polite"></div>
+        <div class="today-line" id="todayLine"></div>
+        <button class="hours-btn" id="hoursBtn" type="button" aria-expanded="false" aria-controls="hoursPanel">
+          <span id="hoursBtnTxt">Ver horarios</span> <i class="fas fa-chevron-down"></i>
+        </button>
+        <div class="hours-panel" id="hoursPanel">
+          <div><ul class="hours-list" id="hoursList"></ul></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="about-band watermark-section" id="acerca" data-watermark="ESENCIA">
+  <div class="about-inner">
+    <div class="chapter">Nosotros</div>
+    <h3 class="serif h-md">Nuestra filosofía</h3>
+    <div class="about-paragraphs"></div>
+    <div class="feature-row"></div>
+  </div>
+</section>
+
+<footer class="footer watermark-section" id="footer" data-watermark="">
+  <div class="wrap">
+    <div class="footer-brand-block">
+      <div class="footer-brand-mark" aria-hidden="true"></div>
+      <div class="footer-brand-name"></div>
+      <div class="footer-brand-tag"></div>
+    </div>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="logo">
+          <span class="logo-mark" aria-hidden="true"></span>
+          <span></span>
+        </a>
+        <p></p>
+      </div>
+      <div class="footer-col">
+        <h5>Navegar</h5>
+        <ul>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#galeria">Galería</a></li>
+          <li><a href="#barberos">Barberos</a></li>
+          <li><a href="#resenas">Reseñas</a></li>
+          <li><a href="#ubicacion">Ubicación</a></li>
+          <li><a href="#acerca">Nosotros</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Horario</h5>
+        <ul>
+          <li><button class="link-btn" type="button" id="footerHours">Ver horarios ↑</button></li>
+          <li hidden><a href=""></a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Social</h5>
+        <ul>
+          <li hidden><a href=""></a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> <span id="footerCopyrightName"></span></span>
+      <div class="legal-links">
+        <button class="link-btn" type="button" data-open="modal-privacy">Aviso de privacidad</button>
+        <button class="link-btn" type="button" data-open="modal-terms">Políticas de servicio</button>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Visor de galería" aria-hidden="true">
+  <div class="lb-top">
+    <span id="lbCount">01 / 06</span>
+    <button class="lb-btn" type="button" id="lbClose" aria-label="Cerrar"><i class="fas fa-xmark"></i></button>
+  </div>
+  <div class="lb-stage">
+    <button class="lb-btn lb-prev" type="button" id="lbPrev" aria-label="Anterior"><i class="fas fa-chevron-left"></i></button>
+    <img id="lbImg" src="" alt="">
+    <button class="lb-btn lb-next" type="button" id="lbNext" aria-label="Siguiente"><i class="fas fa-chevron-right"></i></button>
+  </div>
+  <div class="lb-bottom"><span id="lbCap"></span></div>
+</div>
+
+<div class="modal" id="modal-privacy" role="dialog" aria-modal="true" aria-labelledby="t-privacy" aria-hidden="true">
+  <div class="modal-box">
+    <div class="modal-head">
+      <div><span class="meta" data-legal-date>Legal</span><h2 id="t-privacy">Aviso de privacidad</h2></div>
+      <button class="modal-close" type="button" data-close aria-label="Cerrar"><i class="fas fa-xmark"></i></button>
+    </div>
+    <div class="modal-body">
+      <h3>1. Responsable del tratamiento</h3>
+      <p>El responsable del tratamiento de los datos personales es <strong data-legal="responsable">el titular del establecimiento</strong>, titular del establecimiento <strong data-legal="negocio">la barbería</strong>, con domicilio en <span data-legal="domicilio">el domicilio del establecimiento</span>. Para consultas relacionadas con este aviso o el tratamiento de tus datos, puedes comunicarte mediante <span data-legal="contacto">los medios de contacto publicados en este sitio</span>.</p>
+      <h3>2. Datos que recabamos</h3>
+      <ul>
+        <li>Nombre, teléfono y correo electrónico al reservar o contactarnos.</li>
+        <li>Servicio, fecha y hora de tu cita, y preferencias que nos compartas.</li>
+        <li>Nombre, calificación y comentario si dejas una reseña.</li>
+        <li>Preferencia de tema (claro/oscuro), guardada localmente en tu navegador.</li>
+      </ul>
+      <h3>3. Finalidades</h3>
+      <p>Usamos tus datos para gestionar y confirmar citas, atenderte, responder dudas, mejorar nuestro servicio y publicar reseñas con tu autorización. No vendemos tus datos.</p>
+      <h3>4. Transferencias</h3>
+      <p>Solo compartimos datos con proveedores necesarios para operar (por ejemplo, agenda de citas o alojamiento web) o cuando una autoridad lo requiera conforme a la ley.</p>
+      <h3>5. Derechos ARCO</h3>
+      <p>Puedes solicitar acceso, rectificación, cancelación u oposición al tratamiento de tus datos, o revocar tu consentimiento, mediante <span data-legal="contacto-arco">los medios de contacto publicados en este sitio</span>. La solicitud será atendida conforme a los plazos y requisitos establecidos por la legislación aplicable.</p>
+      <h3>6. Conservación y seguridad</h3>
+      <p>Conservamos tus datos solo el tiempo necesario para las finalidades descritas y aplicamos medidas razonables para protegerlos.</p>
+      <h3>7. Cambios</h3>
+      <p>Podemos actualizar este aviso. La versión vigente siempre estará disponible en este sitio.</p>
+    </div>
+    <div class="modal-foot"><button class="btn btn-primary" type="button" data-close>Entendido</button></div>
+  </div>
+</div>
+
+<div class="modal" id="modal-terms" role="dialog" aria-modal="true" aria-labelledby="t-terms" aria-hidden="true">
+  <div class="modal-box">
+    <div class="modal-head">
+      <div><span class="meta" data-legal-date>Legal</span><h2 id="t-terms">Políticas de servicio</h2></div>
+      <button class="modal-close" type="button" data-close aria-label="Cerrar"><i class="fas fa-xmark"></i></button>
+    </div>
+    <div class="modal-body">
+      <p>Estas condiciones corresponden a <strong data-legal="negocio">la barbería</strong>, con domicilio en <span data-legal="domicilio">el domicilio del establecimiento</span>. Para consultas, utiliza <span data-legal="contacto">los medios de contacto publicados en este sitio</span>.</p>
+      <h3>1. Citas y reservas</h3>
+      <p>Las citas se confirman por los canales indicados en el sitio. Recomendamos reservar con antelación; atendemos sin cita solo si hay disponibilidad.</p>
+      <h3>2. Puntualidad</h3>
+      <ul>
+        <li>La tolerancia para retrasos es de <strong data-legal="tolerancia">0</strong> minutos. Pasado ese tiempo, el establecimiento podrá ajustar o reprogramar la cita según la disponibilidad.</li>
+        <li>Si llegas tarde, el servicio puede acortarse para respetar las citas siguientes.</li>
+      </ul>
+      <h3>3. Cancelaciones y cambios</h3>
+      <p>Avísanos con la mayor anticipación posible para cancelar o reprogramar. Las solicitudes de cambio están sujetas a la disponibilidad del establecimiento. Cualquier condición especial, anticipo o restricción deberá comunicarse antes de confirmar la cita.</p>
+      <h3>4. Precios y pagos</h3>
+      <p>Los precios publicados son de referencia y pueden variar según largo, complejidad o servicios adicionales; te informaremos antes de comenzar. Aceptamos los métodos de pago visibles en el local.</p>
+      <h3>5. Salud y seguridad</h3>
+      <p>Avísanos de alergias, irritaciones o condiciones de la piel antes del servicio. Usamos herramientas sanitizadas y navajas de un solo uso por cliente.</p>
+      <h3>6. Reseñas</h3>
+      <p>Las reseñas deben ser honestas y respetuosas. Nos reservamos el derecho de no publicar contenido ofensivo, falso o ajeno a la experiencia en la barbería.</p>
+      <h3>7. Propiedad intelectual</h3>
+      <p>Los contenidos, marcas e imágenes de este sitio pertenecen al negocio que lo opera o a sus respectivos titulares. Ajusta esta sección antes de publicar.</p>
+      <h3>8. Contacto y modificaciones</h3>
+      <p>Para dudas, comunícate mediante <span data-legal="contacto">los medios de contacto publicados en este sitio</span>. Estas políticas pueden actualizarse cuando cambien las condiciones del servicio. Consulta también nuestro <button class="inline-link" type="button" data-open="modal-privacy">Aviso de privacidad</button>.</p>
+    </div>
+    <div class="modal-foot"><button class="btn btn-primary" type="button" data-close>Entendido</button></div>
+  </div>
+</div>
+
+<!-- MODAL RESERVA -->
+<div class="res-modal" id="resModal" role="dialog" aria-modal="true" aria-labelledby="resTitle" aria-hidden="true">
+  <div class="res-box" id="resBox">
+    <div class="res-head">
+      <div class="res-titles">
+        <span class="res-eyebrow" id="resEyebrow" aria-live="polite">Reserva · Paso 1 de 5</span>
+        <h2 id="resTitle">Elige tu servicio</h2>
+      </div>
+      <button class="res-close" type="button" id="resClose" aria-label="Cerrar reserva"><i class="fas fa-xmark"></i></button>
+    </div>
+    <div class="res-steps" id="resSteps" role="tablist" aria-label="Pasos de reserva">
+      <button type="button" class="res-step active" data-step="servicios" role="tab" aria-selected="true"><span class="n">1</span><span class="lbl">Servicios</span></button>
+      <span class="sep"></span>
+      <button type="button" class="res-step" data-step="barberos" role="tab" aria-selected="false" disabled><span class="n">2</span><span class="lbl">Barberos</span></button>
+      <span class="sep"></span>
+      <button type="button" class="res-step" data-step="calendario" role="tab" aria-selected="false" disabled><span class="n">3</span><span class="lbl">Fecha</span></button>
+      <span class="sep"></span>
+      <button type="button" class="res-step" data-step="datos" role="tab" aria-selected="false" disabled><span class="n">4</span><span class="lbl">Datos</span></button>
+      <span class="sep"></span>
+      <button type="button" class="res-step" data-step="resumen" role="tab" aria-selected="false" disabled><span class="n">5</span><span class="lbl">Resumen</span></button>
+    </div>
+    <div class="res-body" id="resBody">
+      <div class="res-pane active" data-pane="servicios">
+        <p class="res-lead">Selecciona el ritual que quieres agendar.</p>
+        <div class="res-svc-list" id="resSvcList"></div>
+      </div>
+      <div class="res-pane" data-pane="barberos">
+        <p class="res-lead">Elige con quién quieres tu cita.</p>
+        <div class="res-barbers" id="resBarberList"></div>
+      </div>
+      <div class="res-pane" data-pane="calendario">
+        <p class="res-lead">Elige el día y la hora de tu visita.</p>
+        <div class="res-cal">
+          <div class="res-cal-head">
+            <div class="res-cal-title">
+              <span id="resCalMonth">Mes</span>
+              <small>Año <span id="resCalYear">2026</span></small>
+            </div>
+            <div style="display:flex;gap:6px;">
+              <button class="res-cal-nav" type="button" id="resCalPrev" aria-label="Mes anterior"><i class="fas fa-chevron-left"></i></button>
+              <button class="res-cal-nav" type="button" id="resCalNext" aria-label="Mes siguiente"><i class="fas fa-chevron-right"></i></button>
+            </div>
+          </div>
+          <div class="res-cal-grid" id="resCalGrid"></div>
+        </div>
+        <div class="res-times">
+          <span class="res-subtitle">Horarios disponibles</span>
+          <div class="res-times-grid" id="resTimesGrid"></div>
+        </div>
+      </div>
+      <div class="res-pane" data-pane="datos">
+        <p class="res-lead">¿A nombre de quién es la cita?</p>
+        <div class="res-fields">
+          <div class="res-field"><label for="resName">Nombre completo <span class="req">*</span></label><input type="text" id="resName" autocomplete="name" placeholder="Nombre del cliente" maxlength="80"></div>
+          <div class="res-field"><label for="resPhone">Teléfono / WhatsApp <span class="req">*</span></label><input type="tel" id="resPhone" autocomplete="tel" placeholder="Teléfono con lada" maxlength="20"></div>
+          <div class="res-field"><label for="resEmail">Correo electrónico <span class="opt">(opcional)</span></label><input type="email" id="resEmail" autocomplete="email" placeholder="tucorreo@ejemplo.com" maxlength="120"></div>
+          <div class="res-field"><label for="resNotes">Notas <span class="opt">(opcional)</span></label><textarea id="resNotes" placeholder="Agrega indicaciones para tu cita (opcional)" maxlength="300"></textarea></div>
+          <p class="res-err" id="resDataErr" role="alert"></p>
+        </div>
+      </div>
+      <div class="res-pane" data-pane="resumen">
+        <p class="res-lead">Revisa tu reserva. Toca cualquier línea para editarla.</p>
+        <div class="res-summary" id="resSummary"></div>
+      </div>
+      <div class="res-pane" data-pane="exito">
+        <div class="res-success">
+          <div class="ok-icon"><i class="fas fa-check"></i></div>
+          <h3>¡Tu solicitud quedó registrada!</h3>
+          <div class="id-badge" id="resSuccessId">NT-XXXXXX</div>
+          <p class="res-success-note" id="resSuccessNote">
+            Tu solicitud de cita fue registrada. Da clic en Avisar por WhatsApp para enviar los datos de tu reserva a la barbería.
+          </p>
+          <button type="button" class="res-wa-btn" id="resWaBtn">
+            <i class="fab fa-whatsapp"></i> Avisar por WhatsApp
+          </button>
+        </div>
+      </div>
+    </div>
+    <div class="res-foot" id="resFoot"><p class="res-err" id="resFootErr" role="alert" hidden></p>
+      <button type="button" class="res-back" id="resBackBtn"><i class="fas fa-arrow-left"></i> Regresar</button>
+      <button type="button" class="res-next" id="resNextBtn">Continuar <i class="fas fa-arrow-right"></i></button>
+    </div>
+  </div>
+</div>
+
+<div hidden aria-hidden="true">
+  <span id="heroFrase"></span><span id="heroTitulo"></span><span id="heroLead"></span>
+  <img id="heroBg" alt=""><span id="heroCaption"></span><span id="heroVerServicios"></span>
+  <span id="ratingBig"></span><span id="ratingStars"></span><span id="ratingMeta"></span>
+  <a id="btnDejarResena"></a><a id="btnVerTodas"></a><span id="reviewActions"></span>
+  <span id="ctaTitulo"></span><span id="ctaTexto"></span><a id="ctaLlamar"></a>
+  <span id="ubiDesc"></span><span id="cellDir"></span><span id="ubiDir"></span>
+  <span id="cellTel"></span><span id="ubiContacto"></span>
+  <span id="aboutChapter"></span><span id="aboutTitulo"></span><span id="aboutParas"></span>
+  <span id="aboutFeatures"></span><span id="mapAction"></span><a id="mapCta"></a><span id="mapCaption"></span>
+  <span id="footerLema"></span><span id="footerBrand"></span><span id="footerColHorario"></span>
+  <span id="footerHoursLi"></span><span id="footerTelLi"></span><a id="footerTel"></a>
+  <span id="footerColSocial"></span><span id="footerSocial"></span>
+</div>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+<script src="firebase-config.js"></script>
+<script>
+/* ============================================================
+   ESTRUCTURA DE DATOS (idéntica al panel de administración)
+   ============================================================ */
+const DEFAULT_DATA = {
+  marca: { nombre:"", eslogan:"", logoImagen:"" },
+  hero: { frase:"", titulo:"", lead:"", caption:"", imagen:"" },
+  datos: [],
+  servicios: [],
+  galeria: [],
+  barberos: [],
+  ubicacion: { direccion:"", barrio:"", ciudad:"", cp:"", telefono:"", email:"", responsableLegal:"", fechaRevisionLegal:"", mapaUrl:"", googlePlaceId:"", descripcion:"", zonaHoraria:"America/Merida" },
+  horarios: [
+    {id:"lun",dia:"Lunes",apertura:"",cierre:"",cerrado:false},
+    {id:"mar",dia:"Martes",apertura:"",cierre:"",cerrado:false},
+    {id:"mie",dia:"Miércoles",apertura:"",cierre:"",cerrado:false},
+    {id:"jue",dia:"Jueves",apertura:"",cierre:"",cerrado:false},
+    {id:"vie",dia:"Viernes",apertura:"",cierre:"",cerrado:false},
+    {id:"sab",dia:"Sábado",apertura:"",cierre:"",cerrado:false},
+    {id:"dom",dia:"Domingo",apertura:"",cierre:"",cerrado:false}
+  ],
+  nosotros: { titulo:"", parrafos:[], features:[] },
+  cta: { titulo:"", texto:"" },
+  footer: { lema:"" },
+  redes: { instagram:"", facebook:"", tiktok:"", whatsapp:"" },
+  resenas: { items: [], actualizado: "" },
+  reservas: {
+    anticipacionMin:60, diasMaxFuturo:30, intervaloSlots:30, tolerancia:5, whatsapp:"",
+    mensajes: { confirmacion:"", cancelacion:"", reagendamiento:"", recordatorio:"", exito:"¡Listo {{cliente}}! Tu solicitud de cita {{id}} fue registrada. Abre WhatsApp para enviar los datos de tu reserva a la barbería." }
+  },
+  bloqueos: []
+};
+
+let state = structuredClone(DEFAULT_DATA);
+let ocupacion = [];
+let ocupacionReady = false;
+let ocupacionError = false;
+let unsubscribeOcupacion = null;
+let ocupacionQueryKey = '';
+let unsubscribeConfig = null;
+let configured = false;
+
+function businessTimeZone(){
+  const candidate = state?.ubicacion?.zonaHoraria || 'America/Merida';
+  try{ new Intl.DateTimeFormat('en-US',{timeZone:candidate}).format(new Date()); return candidate; }
+  catch(e){ return 'America/Merida'; }
+}
+function businessParts(instant=new Date()){
+  const parts = new Intl.DateTimeFormat('en-CA',{timeZone:businessTimeZone(),year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',second:'2-digit',hourCycle:'h23'}).formatToParts(instant);
+  const out={}; parts.forEach(p=>{ if(p.type!=='literal') out[p.type]=Number(p.value); });
+  return out;
+}
+function businessDateISO(instant=new Date()){
+  const p=businessParts(instant); return `${p.year}-${pad2(p.month)}-${pad2(p.day)}`;
+}
+function businessDateObject(iso=businessDateISO()){
+  const [y,m,d]=String(iso).split('-').map(Number); return new Date(Date.UTC(y,m-1,d));
+}
+function shiftBusinessISO(iso,days){ const d=businessDateObject(iso); d.setUTCDate(d.getUTCDate()+days); return `${d.getUTCFullYear()}-${pad2(d.getUTCMonth()+1)}-${pad2(d.getUTCDate())}`; }
+function businessWeekday(iso=businessDateISO()){ return businessDateObject(iso).getUTCDay(); }
+function businessDateTimeEpoch(iso,time){
+  const [y,m,d]=String(iso||'').split('-').map(Number); const [hh,mm]=String(time||'00:00').split(':').map(Number);
+  if(!Number.isInteger(y)||y<2000||y>2100||!Number.isInteger(m)||m<1||m>12||!Number.isInteger(d)||d<1||d>31||!Number.isInteger(hh)||hh<0||hh>23||!Number.isInteger(mm)||mm<0||mm>59) return NaN;
+  const dateCheck=new Date(Date.UTC(y,m-1,d));
+  if(dateCheck.getUTCFullYear()!==y||dateCheck.getUTCMonth()!==m-1||dateCheck.getUTCDate()!==d) return NaN;
+  const target=Date.UTC(y,m-1,d,hh,mm,0); let guess=target;
+  for(let i=0;i<5;i++){
+    const p=businessParts(new Date(guess));
+    const represented=Date.UTC(p.year,p.month-1,p.day,p.hour,p.minute,p.second||0);
+    const next=target-(represented-guess); if(next===guess) break; guess=next;
+  }
+  return guess;
+}
+
+const $ = id => document.getElementById(id);
+function esc(s){ return String(s??'').replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+function pad2(n){ return String(n).padStart(2,'0'); }
+function ymd(d){ return d.getUTCFullYear()+'-'+pad2(d.getUTCMonth()+1)+'-'+pad2(d.getUTCDate()); }
+function safeImg(u){ u=String(u||'').trim(); if(/^https:\/\//i.test(u)) return u; if(/^data:image\/(?:png|jpeg|webp|gif);base64,/i.test(u)) return u; return ''; }
+function safeUrl(u){
+  u = String(u||'').trim();
+  if(!u) return '';
+  if(/^(javascript|data|vbscript):/i.test(u)) return '';
+  if(/^(https?:|mailto:|tel:|#|\/)/i.test(u)) return u;
+  return 'https://'+u;
+}
+function socialUrl(net, v){
+  v = String(v||'').trim(); if(!v) return '';
+  if(/^@/.test(v)){
+    const h = v.slice(1);
+    return ({instagram:'https://instagram.com/', facebook:'https://facebook.com/', tiktok:'https://www.tiktok.com/@'}[net]||'https://')+h;
+  }
+  return safeUrl(v);
+}
+function digits(s){ return String(s||'').replace(/\D/g,''); }
+function normalizeMxPhone(value){
+  const raw=String(value??'').trim();
+  if(!raw || !/^\+?[0-9().\s-]+$/.test(raw)) return '';
+  let n=digits(raw);
+  const explicitInternational=raw.startsWith('+') || n.startsWith('00');
+  if(n.startsWith('00')) n=n.slice(2);
+  if(n.startsWith('521') && n.length===13) n='52'+n.slice(3);
+  if(n.length===10 && !explicitInternational) n='52'+n;
+  if(n.length<8 || n.length>15) return '';
+  if(n.length<10 && !explicitInternational) return '';
+  return n;
+}
+function isValidPhoneInput(value){
+  const raw=String(value??'').trim();
+  if(!/^\+?[0-9().\s-]+$/.test(raw)) return false;
+  const normalized=normalizeMxPhone(raw);
+  const length=digits(normalized).length;
+  return !!normalized && length>=10 && length<=15;
+}
+function phoneHref(value){
+  const normalized=normalizeMxPhone(value);
+  return normalized ? 'tel:+'+normalized : '';
+}
+function fmtDateLong(s){
+  if(!s) return '';
+  const [y,m,d] = s.split('-').map(Number);
+  const dt = new Date(Date.UTC(y,m-1,d));
+  const dow = ['Domingo','Lunes','Martes','Miércoles','Jueves','Viernes','Sábado'][dt.getUTCDay()];
+  const months = ['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
+  return `${dow} ${d} de ${months[m-1]} de ${y}`;
+}
+
+const UNSAFE_CONFIG_KEYS=new Set(['__proto__','prototype','constructor']);
+function sanitizeConfigValue(value){
+  if(Array.isArray(value)) return value.map(sanitizeConfigValue);
+  if(value && typeof value==='object'){
+    const out={};
+    Object.keys(value).forEach(key=>{
+      if(UNSAFE_CONFIG_KEYS.has(key)) return;
+      out[key]=sanitizeConfigValue(value[key]);
+    });
+    return out;
+  }
+  return value;
+}
+function deepMergeDefaults(def, val){
+  if(Array.isArray(def)) return Array.isArray(val) ? sanitizeConfigValue(val) : structuredClone(def);
+  if(def && typeof def==='object'){
+    const out = {};
+    const v = (val && typeof val==='object' && !Array.isArray(val)) ? val : {};
+    Object.keys(def).forEach(k=>{ if(!UNSAFE_CONFIG_KEYS.has(k)) out[k] = deepMergeDefaults(def[k], v[k]); });
+    Object.keys(v).forEach(k=>{ if(!UNSAFE_CONFIG_KEYS.has(k) && !Object.prototype.hasOwnProperty.call(out,k)) out[k]=sanitizeConfigValue(v[k]); });
+    return out;
+  }
+  return (val===undefined || val===null) ? def : val;
+}
+function migrarMensajeExitoPredeterminado(config){
+  const mensajes=config?.reservas?.mensajes;
+  if(mensajes?.exito==='¡Listo {{cliente}}! Tu cita {{id}} quedó agendada. Abre WhatsApp para avisar a la barbería.') mensajes.exito=DEFAULT_DATA.reservas.mensajes.exito;
+}
+function fsReady(){ return !!(window.firebaseReady && window.firebaseReady() && window.firebaseDb); }
+
+function renderHeroTitulo(titulo){
+  const safe = esc(titulo);
+  return safe.replace(/\*([^*]+)\*/g, '<span class="accent">$1</span>').replace(/\n/g, '<br>');
+}
+
+function hideIfEmpty(section, hasData){
+  const el = typeof section==='string' ? document.querySelector(section) : section;
+  if(el) el.style.display = hasData ? '' : 'none';
+  return !!hasData;
+}
+
+const getServicios = () => (state.servicios||[]).filter(s=>s && s.nombre && s.activo!==false);
+const getBarberos  = () => (state.barberos||[]).filter(b=>b && b.nombre && b.activo!==false);
+const getService   = id => getServicios().find(s=>s.id===id) || null;
+const getBarber    = id => getBarberos().find(b=>b.id===id) || null;
+const canBook      = () => getServicios().length>0 && getBarberos().length>0;
+
+function normalizeHorarios(){
+  const arr = Array.isArray(state.horarios) ? state.horarios : [];
+  return DEFAULT_DATA.horarios.map((def,i)=>{
+    const f = arr.find(h=>h && h.id===def.id) || arr[i] || {};
+    return { id:def.id, dia:f.dia||def.dia, apertura:f.apertura||'', cierre:f.cierre||'', cerrado:!!f.cerrado };
+  });
+}
+const hasHorarios = () => normalizeHorarios().some(h=>h.cerrado || (h.apertura && h.cierre));
+
+const SEC = {};
+
+function resolveWhatsAppConfig(){
+  const r=state.reservas||{}, socials=state.redes||{};
+  const candidates=[r.whatsapp,socials.whatsapp];
+  for(const candidate of candidates){
+    let raw=String(candidate||'').trim();
+    if(!raw) continue;
+    if(/^(?:wa\.me|api\.whatsapp\.com|web\.whatsapp\.com|whatsapp\.com)\//i.test(raw)) raw='https://'+raw;
+    if(/^https?:\/\//i.test(raw)){
+      try{
+        const parsed=new URL(raw);
+        const host=parsed.hostname.toLowerCase().replace(/^www\./,'');
+        if(!['wa.me','api.whatsapp.com','web.whatsapp.com','whatsapp.com'].includes(host)) continue;
+        let number='';
+        if(host==='wa.me'){
+          const first=parsed.pathname.split('/').filter(Boolean)[0]||'';
+          if(/^\+?[0-9]+$/.test(first)){
+            const linkedDigits=digits(first);
+            number=normalizeMxPhone(linkedDigits.length<10?'+'+linkedDigits:first);
+            if(!number) continue;
+            return {url:'https://wa.me/'+number+parsed.search,number};
+          }
+          if(first.toLowerCase()==='message' && parsed.pathname.split('/').filter(Boolean).length>=2) return {url:parsed.href,number:''};
+          continue;
+        }
+        const rawPhone=parsed.searchParams.get('phone')||'';
+        if(rawPhone){
+          const linkedDigits=digits(rawPhone);
+          number=normalizeMxPhone(linkedDigits.length<10?'+'+linkedDigits:rawPhone);
+          if(!number) continue;
+          const target=new URL('https://wa.me/'+number);
+          const text=parsed.searchParams.get('text');
+          if(text) target.searchParams.set('text',text);
+          return {url:target.href,number};
+        }
+        if(host==='whatsapp.com' && /^\/(?:channel|business)\//i.test(parsed.pathname)) return {url:parsed.href,number:''};
+      }catch(_){ continue; }
+    }
+    const number=normalizeMxPhone(raw);
+    if(number) return {url:'https://wa.me/'+number,number};
+  }
+  return null;
+}
+function whatsappNumber(){ return resolveWhatsAppConfig()?.number||''; }
+
+function renderLegal(){
+  const m=state.marca||{},u=state.ubicacion||{},r=state.reservas||{};
+  const business=String(m.nombre||'La barbería').trim();
+  const responsible=String(u.responsableLegal||m.nombre||'el titular del establecimiento').trim();
+  const address=[u.direccion,u.barrio,u.ciudad,u.cp?('CP '+u.cp):''].filter(Boolean).join(', ');
+  const email=String(u.email||'').trim();
+  const phone=String(u.telefono||'').trim();
+  const contactParts=[];
+  if(email) contactParts.push(`<a href="mailto:${esc(email)}">${esc(email)}</a>`);
+  const legalPhoneHref=phoneHref(phone);
+  if(legalPhoneHref) contactParts.push(`<a href="${esc(legalPhoneHref)}">${esc(phone)}</a>`);
+  const contact=contactParts.length?contactParts.join(' o '):'los medios de contacto publicados en este sitio';
+  const values={
+    responsable:esc(responsible),
+    negocio:esc(business),
+    domicilio:esc(address||'el domicilio del establecimiento'),
+    contacto:contact,
+    'contacto-arco':contact,
+    tolerancia:esc(String(typeof r.tolerancia==='number'&&Number.isInteger(r.tolerancia)&&r.tolerancia>=0&&r.tolerancia<=50?r.tolerancia:5))
+  };
+  document.querySelectorAll('[data-legal]').forEach(el=>{
+    const key=el.getAttribute('data-legal');
+    if(Object.prototype.hasOwnProperty.call(values,key)) el.innerHTML=values[key];
+  });
+  const rawDate=String(u.fechaRevisionLegal||'').trim();
+  let dateLabel='Legal';
+  if(/^\d{4}-\d{2}-\d{2}$/.test(rawDate)){
+    const date=new Date(rawDate+'T12:00:00');
+    if(!Number.isNaN(date.getTime())) dateLabel='Legal · Revisado: '+new Intl.DateTimeFormat('es-MX',{day:'numeric',month:'long',year:'numeric'}).format(date);
+  }
+  document.querySelectorAll('[data-legal-date]').forEach(el=>el.textContent=dateLabel);
+}
+function setMeta(sel, attr, val){
+  let el = document.querySelector(sel);
+  if(!el){
+    el = document.createElement('meta');
+    const [k,v] = sel.replace(/^meta\[|\]$/g,'').split('=');
+    el.setAttribute(k, v.replace(/"/g,''));
+    document.head.appendChild(el);
+  }
+  el.setAttribute(attr, val);
+}
+function renderSeo(){
+  const m = state.marca || {}, u = state.ubicacion || {}, h = state.hero || {};
+  const title = m.nombre || 'Barbería';
+  document.title = title;
+  window.setBarberFavicon(m.logoImagen);
+  try{
+    if(m.nombre||m.logoImagen) localStorage.setItem('brand_cache_v1',JSON.stringify({n:m.nombre||'',l:m.logoImagen||''}));
+    else localStorage.removeItem('brand_cache_v1');
+  }catch(e){}
+  setMeta('meta[property="og:title"]','content',title);
+  setMeta('meta[name="twitter:title"]','content',title);
+  const desc = (h.lead || state.ubicacion?.descripcion || 'Consulta información y reservaciones en línea.').replace(/\s+/g,' ').slice(0,160);
+  setMeta('meta[name="description"]','content',desc);
+  setMeta('meta[property="og:description"]','content',desc);
+  setMeta('meta[name="twitter:description"]','content',desc);
+  setMeta('meta[name="author"]','content',m.nombre||'Barbería');
+  const shareImage=/^https?:\/\//i.test(h.imagen||'')?h.imagen:(/^https?:\/\//i.test(m.logoImagen||'')?m.logoImagen:'');
+  setMeta('meta[property="og:image"]','content',shareImage);
+  setMeta('meta[name="twitter:image"]','content',shareImage);
+  setMeta('meta[property="og:site_name"]','content',m.nombre||'Barbería');
+  setMeta('meta[name="twitter:card"]','content',shareImage?'summary_large_image':'summary');
+  let ld = $('ldJson');
+  if(!ld){ ld = document.createElement('script'); ld.type='application/ld+json'; ld.id='ldJson'; document.head.appendChild(ld); }
+  if(m.nombre){
+    const map = {lun:'Mo',mar:'Tu',mie:'We',jue:'Th',vie:'Fr',sab:'Sa',dom:'Su'};
+    const obj = { '@context':'https://schema.org', '@type':'BarberShop', name:m.nombre, url:location.href.split('#')[0] };
+    if(desc) obj.description = desc;
+    const schemaPhone=normalizeMxPhone(u.telefono); if(schemaPhone) obj.telephone = '+'+schemaPhone;
+    if(u.email) obj.email = u.email;
+    if(/^https?:\/\//i.test(h.imagen||'')) obj.image = h.imagen;
+    if(u.direccion || u.ciudad){
+      obj.address = { '@type':'PostalAddress', streetAddress:u.direccion||'', addressLocality:u.ciudad||'', postalCode:u.cp||'' };
+    }
+    const oh = normalizeHorarios().filter(x=>!x.cerrado && x.apertura && x.cierre).map(x=>`${map[x.id]} ${x.apertura}-${x.cierre}`);
+    if(oh.length) obj.openingHours = oh;
+    ld.textContent = JSON.stringify(obj);
+  } else ld.textContent = '';
+}
+
+function hasConfigContent(){
+  const s = state;
+  const u = s.ubicacion || {};
+  const hasLocation = !!(u.direccion || u.barrio || u.ciudad || u.cp || u.telefono || u.email || u.mapaUrl || u.descripcion);
+  return !!(
+    s.marca.nombre || s.marca.logoImagen || s.marca.eslogan ||
+    s.hero.frase || s.hero.titulo || s.hero.lead || s.hero.imagen || s.hero.caption ||
+    s.datos.length || s.servicios.length || s.galeria.length || s.barberos.length ||
+    hasLocation ||
+    s.nosotros.titulo || s.nosotros.parrafos.length || s.nosotros.features.length ||
+    s.cta.titulo || s.cta.texto || s.footer.lema ||
+    Object.values(s.redes).some(Boolean)
+  );
+}
+
+async function loadAndApply(){
+  cacheSections();
+  if(!fsReady()){
+    showUnconfigured();
+    return;
+  }
+  const db = window.firebaseDb;
+  try{
+    const snap = await db.collection('config').get();
+    const loaded = structuredClone(DEFAULT_DATA);
+    snap.forEach(doc=>{
+      if(!(doc.id in DEFAULT_DATA)) return;
+      const v = doc.data().v;
+      if(v===undefined) return;
+      loaded[doc.id] = deepMergeDefaults(DEFAULT_DATA[doc.id], v);
+    });
+    migrarMensajeExitoPredeterminado(loaded);
+    state = loaded;
+  }catch(e){
+    console.error('[firebase] load config', e);
+    showUnconfigured();
+    return;
+  }
+  startConfigRealtime(db);
+  if(!hasConfigContent()){ showUnconfigured(); return; }
+  configured = true;
+  renderAll();
+}
+
+function startConfigRealtime(db){
+  if(unsubscribeConfig){ unsubscribeConfig(); unsubscribeConfig=null; }
+  unsubscribeConfig=db.collection('config').onSnapshot(snap=>{
+    const loaded=structuredClone(DEFAULT_DATA);
+    snap.forEach(doc=>{
+      if(!Object.prototype.hasOwnProperty.call(DEFAULT_DATA,doc.id)) return;
+      const v=doc.data().v;
+      if(v===undefined) return;
+      loaded[doc.id]=deepMergeDefaults(DEFAULT_DATA[doc.id],v);
+    });
+    migrarMensajeExitoPredeterminado(loaded);
+    if(JSON.stringify(loaded)===JSON.stringify(state)) return;
+    state=loaded;
+    configured=hasConfigContent();
+    if(configured){ renderAll(); }
+    else showUnconfigured();
+    if(resModal?.classList.contains('open') && resState.step==='calendario' && resState.barberId){
+      startRealtime(db,resState.barberId);
+      renderCalendar(); renderTimes(); updateNav();
+    }
+  },err=>console.warn('[firebase] config realtime',err));
+}
+
+function startRealtime(db,barberoId){
+  if(!barberoId){ if(unsubscribeOcupacion){unsubscribeOcupacion();unsubscribeOcupacion=null;} ocupacionQueryKey=''; ocupacion=[]; ocupacionReady=false; return; }
+  const hoy=businessDateISO();
+  const rawMaxDias=Number(state.reservas?.diasMaxFuturo);
+  const maxDias=Number.isInteger(rawMaxDias)&&rawMaxDias>=1&&rawMaxDias<=365?rawMaxDias:30;
+  const hasta=shiftBusinessISO(hoy,maxDias);
+  const queryKey=hoy+'|'+hasta+'|'+barberoId;
+  if(unsubscribeOcupacion && ocupacionQueryKey===queryKey) return;
+  if(unsubscribeOcupacion){ unsubscribeOcupacion(); unsubscribeOcupacion=null; }
+  ocupacionQueryKey=queryKey;
+  ocupacionReady=false; ocupacionError=false; ocupacion=[];
+  unsubscribeOcupacion=db.collection('reservas_publicas')
+    .where('barberoId','==',barberoId)
+    .where('fecha','>=',hoy).where('fecha','<=',hasta)
+    .onSnapshot(snap=>{
+      ocupacion=snap.docs.map(d=>({id:d.id,...d.data()}));
+      ocupacionReady=true; ocupacionError=false;
+      if(resModal?.classList.contains('open') && resState.step==='calendario'){
+        renderCalendar(); renderTimes(); updateNav();
+      }
+    },err=>{
+      console.error('[firebase] disponibilidad pública',err);
+      ocupacion=[]; ocupacionReady=false; ocupacionError=true;
+      if(resModal?.classList.contains('open') && resState.step==='calendario'){
+        renderCalendar(); renderTimes(); updateNav();
+      }
+    });
+}
+
+const LOCK_STEP_MIN=15;
+const BOOKING_START_STEP_MIN=5;
+function lockDocId(fecha,barberoId,minuto){
+  const safeBarbero=String(barberoId||'').replace(/[^a-zA-Z0-9_-]/g,'_');
+  const hh=String(Math.floor(minuto/60)).padStart(2,'0');
+  const mm=String(minuto%60).padStart(2,'0');
+  return `${fecha}_${safeBarbero}_${hh}${mm}`;
+}
+function lockDescriptors(cita){
+  if(typeof cita?.hora!=='string' || typeof cita?.fecha!=='string' || typeof cita?.barberoId!=='string') return [];
+  const raw=cita.hora;
+  const fecha=cita.fecha;
+  const barberoId=cita.barberoId;
+  if(!/^([01]\d|2[0-3]):[0-5]\d$/.test(raw) || !/^\d{4}-\d{2}-\d{2}$/.test(fecha) || !Number.isFinite(businessDateTimeEpoch(fecha,raw)) || !/^[A-Za-z0-9_-]{1,80}$/.test(barberoId)) return [];
+  const [hh,mm]=raw.split(':').map(Number);
+  const start=hh*60+mm;
+  const rawDur=Number(cita?.duracionMin);
+  const dur=(!Number.isFinite(rawDur)||rawDur===0)?30:rawDur;
+  if(!Number.isInteger(dur) || dur<1 || dur>180 || start+dur>1440) return [];
+  const rawTolerancia=state?.reservas?.tolerancia;
+  const tolerancia=typeof rawTolerancia==='number'&&Number.isInteger(rawTolerancia)&&rawTolerancia>=0&&rawTolerancia<=50?rawTolerancia:5;
+  if(!Number.isInteger(tolerancia) || start+dur+tolerancia>1440) return [];
+  if(Math.ceil(((start%LOCK_STEP_MIN)+dur+tolerancia)/LOCK_STEP_MIN)>16) return [];
+  const from=Math.floor(start/LOCK_STEP_MIN)*LOCK_STEP_MIN;
+  const to=Math.ceil((start+dur+tolerancia)/LOCK_STEP_MIN)*LOCK_STEP_MIN;
+  const out=[];
+  for(let m=from;m<to;m+=LOCK_STEP_MIN){
+    const next=Math.min(1440,m+LOCK_STEP_MIN);
+    const inicio=`${String(Math.floor(m/60)).padStart(2,'0')}:${String(m%60).padStart(2,'0')}`;
+    const fin=next===1440?'24:00':`${String(Math.floor(next/60)).padStart(2,'0')}:${String(next%60).padStart(2,'0')}`;
+    out.push({id:lockDocId(cita.fecha,cita.barberoId,m),fecha:cita.fecha,barberoId:cita.barberoId,inicio,fin});
+  }
+  return out;
+}
+
+function slotsDisponibles(fecha, barberoId, servicioId, excluirCitaId=null){
+  const cfg = state.reservas || {};
+  const rawIntervalo=Number(cfg.intervaloSlots);
+  const intervalo=Number.isInteger(rawIntervalo)&&rawIntervalo>=5&&rawIntervalo<=240&&rawIntervalo%5===0?rawIntervalo:30;
+  const rawAnticipacion=Number(cfg.anticipacionMin);
+  const anticipacion=Number.isInteger(rawAnticipacion)&&rawAnticipacion>=0&&rawAnticipacion<=10080?rawAnticipacion:0;
+  const rawDiasMax=Number(cfg.diasMaxFuturo);
+  const diasMax=Number.isInteger(rawDiasMax)&&rawDiasMax>=1&&rawDiasMax<=365?rawDiasMax:30;
+  const res = [];
+  const partes = String(fecha || '').split('-').map(Number);
+  if(partes.length!==3 || partes.some(n=>!Number.isFinite(n))) return res;
+  const f = businessDateObject(fecha);
+  if(Number.isNaN(f.getTime()) || f.getUTCMonth()!==partes[1]-1 || f.getUTCDate()!==partes[2]) return res;
+  const diffDays = Math.round((businessDateObject(fecha).getTime()-businessDateObject(businessDateISO()).getTime())/86400000);
+  if(diffDays < 0 || diffDays > diasMax) return res;
+  const aplicaExcepcion=b=>{ const desde=b.fechaInicio||b.fecha, hasta=b.fechaFin||b.fechaInicio||b.fecha; return fecha>=desde && fecha<=hasta; };
+  const excepcion=(state.bloqueos||[]).find(b=>b.barberoId===barberoId && aplicaExcepcion(b))
+    || (state.bloqueos||[]).find(b=>!b.barberoId && aplicaExcepcion(b)) || null;
+  if(excepcion && excepcion.tipo!=='horario_especial') return res;
+  const minTime = Date.now() + anticipacion*60000;
+  const barb = (state.barberos||[]).find(b => b.id===barberoId);
+  if(!barb || barb.activo===false) return res;
+  const serviciosIds = Array.isArray(barb.serviciosIds) ? barb.serviciosIds : [];
+  const serviceConfig=(state.servicios||[]).find(s=>s.id===servicioId);
+  if(!serviceConfig || serviceConfig.activo===false) return res;
+  if(serviceConfig.asignacionBarberos==='seleccionados'){
+    if(!(Array.isArray(serviceConfig.barberosIds)&&serviceConfig.barberosIds.includes(barberoId))) return res;
+  }else if(serviceConfig.asignacionBarberos!=='todos' && serviciosIds.length && !serviciosIds.includes(servicioId)) return res;
+  const serviceDays=Array.isArray(serviceConfig.diasDisponibles)?serviceConfig.diasDisponibles:null;
+  if(serviceDays && !serviceDays.includes(f.getUTCDay())) return res;
+  const dow = f.getUTCDay()===0 ? 7 : f.getUTCDay();
+  const dayKey=['dom','lun','mar','mie','jue','vie','sab'][f.getUTCDay()];
+  const horarioEspecialAplica=excepcion?.tipo==='horario_especial' && excepcion.barberoId===barberoId;
+  const weekly=barb.horarioSemanal&&barb.horarioSemanal[dayKey];
+  if(weekly){
+    if(!weekly.activo && !horarioEspecialAplica) return res;
+  }else if(!(barb.diasTrabaja||[]).includes(dow) && !horarioEspecialAplica) return res;
+  const hp = barb.horarioPropio;
+  const horarioGeneral = (state.horarios||[]).find(h => h.id===dayKey);
+  const apertura = excepcion?.tipo==='horario_especial' ? excepcion.apertura : (weekly ? weekly.apertura : (hp ? hp.apertura : horarioGeneral?.apertura));
+  const cierre = excepcion?.tipo==='horario_especial' ? excepcion.cierre : (weekly ? weekly.cierre : (hp ? hp.cierre : horarioGeneral?.cierre));
+  const cerrado = excepcion?.tipo==='horario_especial' ? false : (weekly ? !weekly.activo : (hp ? hp.cerrado : horarioGeneral?.cerrado));
+  if(cerrado || !apertura || !cierre) return res;
+  const serv = (state.servicios||[]).find(s => s.id===servicioId);
+  const rawDur=Number(serv?.duracionMin);
+  const dur=(!Number.isFinite(rawDur)||rawDur===0)?30:rawDur;
+  if(!Number.isInteger(dur)||dur<1||dur>180) return res;
+  const toMin = t => { const [h,m] = String(t||'').split(':').map(Number); return h*60+(m||0); };
+  let start=Math.ceil(toMin(apertura)/BOOKING_START_STEP_MIN)*BOOKING_START_STEP_MIN, end=toMin(cierre);
+  const customAvailability=serviceConfig.disponibilidadPersonalizada;
+  if(customAvailability?.activa===true){
+    const dayAvailability=customAvailability.dias?.[dayKey];
+    if(!dayAvailability||dayAvailability.activo!==true||!dayAvailability.desde||!dayAvailability.hasta)return res;
+    start=Math.max(start,Math.ceil(toMin(dayAvailability.desde)/BOOKING_START_STEP_MIN)*BOOKING_START_STEP_MIN);
+    end=Math.min(end,toMin(dayAvailability.hasta));
+  }
+  if(start>=end)return res;
+  if(!ocupacionReady || ocupacionError) return res;
+  const ocupados=new Set(ocupacion
+    .filter(o=>o.fecha===fecha && o.barberoId===barberoId)
+    .map(o=>o.id));
+  for(let t=start; t+dur<=end; t+=intervalo){
+    const hh=String(Math.floor(t/60)).padStart(2,'0'), mm=String(t%60).padStart(2,'0');
+    const pauseList=(excepcion?.tipo==='horario_especial'?[]:(Array.isArray(weekly?.descansos)?weekly.descansos:[]));
+    const overlapsPause=pauseList.some(p=>{const ps=toMin(p?.inicio),pe=toMin(p?.fin);return Number.isFinite(ps)&&Number.isFinite(pe)&&ps<pe&&t<pe&&t+dur>ps;});
+    if(overlapsPause) continue;
+    const slotEpoch = businessDateTimeEpoch(fecha, `${hh}:${mm}`);
+    if(!Number.isFinite(slotEpoch) || slotEpoch < minTime) continue;
+    const candidateLocks=lockDescriptors({fecha,barberoId,hora:`${hh}:${mm}`,duracionMin:dur});
+    const overlap=candidateLocks.length===0 || candidateLocks.some(lock=>ocupados.has(lock.id));
+    if(!overlap) res.push(`${hh}:${mm}`);
+  }
+  return res;
+}
+
+function bloqueoVisible(fecha, barberoId){
+  const aplica=b=>{ const desde=b.fechaInicio||b.fecha, hasta=b.fechaFin||b.fechaInicio||b.fecha; return fecha>=desde && fecha<=hasta && b.visiblePublico && b.visiblePublico!=='Oculto'; };
+  return (state.bloqueos||[]).find(b=>b.barberoId===barberoId && aplica(b))
+    || (state.bloqueos||[]).find(b=>!b.barberoId && aplica(b)) || null;
+}
+function bloqueoTexto(b){
+  const base=b.tipo==='horario_especial'?`Horario especial · ${b.apertura||''}–${b.cierre||''}`:(b.visiblePublico==='Evento'?'Evento especial':'Cerrado');
+  return base+(b.motivo?' · '+b.motivo:'');
+}
+
+function generarIdCita(){
+  const [year,month] = businessDateISO().split('-');
+  const yy = year.slice(2);
+  const mm = month;
+  const chars = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+  if(!window.crypto || typeof window.crypto.getRandomValues !== 'function'){
+    throw new Error('Este navegador no permite generar identificadores seguros.');
+  }
+  const bytes = new Uint8Array(8);
+  window.crypto.getRandomValues(bytes);
+  const rnd = Array.from(bytes, byte => chars[byte & 31]).join('');
+  return `CT-${yy}${mm}-${rnd}`;
+}
+
+const resState = {
+  step:'servicios',
+  serviceId:null, barberId:null,
+  date:null, time:null,
+  name:'', phone:'', email:'', notes:'',
+  bookingId:null, saving:false
+};
+const RES_STEPS_ORDER = ['servicios','barberos','calendario','datos','resumen'];
+
+const resModal      = $('resModal');
+const resClose      = $('resClose');
+const resSteps      = $('resSteps');
+const resBody       = $('resBody');
+const resFoot       = $('resFoot');
+const resBackBtn    = $('resBackBtn');
+const resNextBtn    = $('resNextBtn');
+const resTitle      = $('resTitle');
+const resEyebrow    = $('resEyebrow');
+const resSvcList    = $('resSvcList');
+const resBarberList = $('resBarberList');
+const resCalGrid    = $('resCalGrid');
+const resCalMonth   = $('resCalMonth');
+const resCalYear    = $('resCalYear');
+const resCalPrev    = $('resCalPrev');
+const resCalNext    = $('resCalNext');
+const resTimesGrid  = $('resTimesGrid');
+const resSummary    = $('resSummary');
+const resDataErr    = $('resDataErr');
+const resFootErr    = $('resFootErr');
+const resName       = $('resName');
+const resPhone      = $('resPhone');
+const resEmail      = $('resEmail');
+const resNotes      = $('resNotes');
+const resSuccessId  = $('resSuccessId');
+const resSuccessNote= $('resSuccessNote');
+const resWaBtn      = $('resWaBtn');
+const RES_SUCCESS_DEFAULT = resSuccessNote.textContent.trim();
+
+let calView = businessDateObject(); calView.setUTCDate(1);
+let lastFocusedEl = null;
+
+function setFootErr(msg){ resFootErr.textContent = msg||''; resFootErr.hidden = !msg; }
+
+function serviceBookingIssue(service){
+  const raw=Number(service?.duracionMin);
+  const dur=(!Number.isFinite(raw)||raw===0)?30:raw;
+  const rawTolerance=Number(state.reservas?.tolerancia);
+  const tolerance=Number.isInteger(rawTolerance)&&rawTolerance>=0&&rawTolerance<=50?rawTolerance:5;
+  if(!Number.isInteger(dur)||dur<1||dur>180) return 'Duración no válida para reservar en línea.';
+  if(Math.ceil((dur+tolerance+10)/LOCK_STEP_MIN)>16) return 'Este servicio supera la capacidad segura de reservas con el margen actual.';
+  return '';
+}
+
+function renderServices(){
+  const list = getServicios();
+  if(!list.length){
+    resSvcList.innerHTML = '<div style="padding:20px;color:var(--gray)">No hay servicios disponibles por ahora.</div>';
+    return;
+  }
+  resSvcList.innerHTML = list.map(s=>{
+    const issue=serviceBookingIssue(s);
+    const disabled=!!issue;
+    return `
+    <button type="button" class="res-svc" data-svc="${esc(s.id)}" aria-pressed="${resState.serviceId===s.id?'true':'false'}" ${disabled?'disabled aria-disabled="true" title="'+esc(issue)+'"':''}>
+      <span class="res-svc-img">${s.imagen?`<img src="${esc(safeImg(s.imagen))}" alt="" loading="lazy">`:''}</span>
+      <span class="res-svc-info">
+        <span class="res-svc-name">${esc(s.nombre)}</span>
+        <span class="res-svc-desc">${esc(s.descripcion||'')}</span>
+      </span>
+      <span class="res-svc-meta">
+        <span class="res-svc-price">${esc(s.precio||'')}</span>
+        <span class="res-svc-dur">${esc(s.duracion||'')}</span>
+      </span>
+    </button>`;
+  }).join('');
+}
+function selectService(id){
+  const selected=getService(id);
+  if(!selected || serviceBookingIssue(selected)) return;
+  if(resState.serviceId !== id){ resState.date = null; resState.time = null; }
+  resState.serviceId = id;
+  if(resState.barberId && !barberOffers(getBarber(resState.barberId), id)) resState.barberId = null;
+  resSvcList.querySelectorAll('.res-svc').forEach(btn=>{
+    btn.setAttribute('aria-pressed', btn.dataset.svc === id ? 'true' : 'false');
+  });
+  updateNav();
+}
+function barberOffers(b, serviceId){
+  if(!b || b.activo===false) return false;
+  const service=getService(serviceId);
+  if(!service || service.activo===false) return false;
+  if(service.asignacionBarberos==='seleccionados') return Array.isArray(service.barberosIds)&&service.barberosIds.includes(b.id);
+  if(service.asignacionBarberos==='todos') return true;
+  const ids = Array.isArray(b.serviciosIds) ? b.serviciosIds : [];
+  return !ids.length || ids.includes(serviceId);
+}
+
+function renderBarbers(){
+  const list = getBarberos().filter(b=>!resState.serviceId || barberOffers(b, resState.serviceId));
+  if(!list.length){
+    resBarberList.innerHTML = '<div style="padding:20px;color:var(--gray)">No hay barberos disponibles para este servicio.</div>';
+    return;
+  }
+  resBarberList.innerHTML = list.map(b=>`
+    <button type="button" class="res-barber" data-barber="${esc(b.id)}" aria-pressed="${resState.barberId===b.id?'true':'false'}">
+      <span class="res-barber-img">${b.foto?`<img src="${esc(safeImg(b.foto))}" alt="" loading="lazy">`:''}</span>
+      <span class="res-barber-info">
+        <span class="res-barber-name">${esc(b.nombre)}</span>
+        <span class="res-barber-role">${esc(b.rol||'')}</span>
+        ${b.especialidad?`<span class="res-barber-specialty">${esc(b.especialidad)}</span>`:''}
+      </span>
+    </button>`).join('');
+}
+function selectBarber(id){
+  if(resState.barberId !== id){ resState.date = null; resState.time = null; }
+  resState.barberId = id;
+  resBarberList.querySelectorAll('.res-barber').forEach(btn=>{
+    btn.setAttribute('aria-pressed', btn.dataset.barber === id ? 'true' : 'false');
+  });
+  updateNav();
+}
+
+function selectDate(dtStr){
+  resState.date = dtStr;
+  resState.time = null;
+  renderCalendar();
+  renderTimes();
+  updateNav();
+}
+
+function renderCalendar(){
+  const y = calView.getUTCFullYear();
+  const m = calView.getUTCMonth();
+  const startDow = new Date(Date.UTC(y,m,1)).getUTCDay();
+  const daysInMonth = new Date(Date.UTC(y,m+1,0)).getUTCDate();
+  const todayISO = businessDateISO();
+  const today = businessDateObject(todayISO);
+  const rawDiasMax=Number(state.reservas?.diasMaxFuturo);
+  const diasMax=Number.isInteger(rawDiasMax)&&rawDiasMax>=1&&rawDiasMax<=365?rawDiasMax:30;
+  const monthNames = ['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Septiembre','Octubre','Noviembre','Diciembre'];
+  resCalMonth.textContent = monthNames[m];
+  resCalYear.textContent = y;
+  const dows = ['D','L','M','M','J','V','S'];
+  let html = dows.map(d=>`<div class="res-cal-dow">${d}</div>`).join('');
+  for(let i=0;i<startDow;i++) html += `<div class="res-cal-day empty"></div>`;
+  for(let d=1; d<=daysInMonth; d++){
+    const dt = new Date(Date.UTC(y,m,d));
+    const dtStr = ymd(dt);
+    const diff = Math.round((dt.getTime()-today.getTime())/86400000);
+    let disabled = diff<0 || diff>diasMax || !resState.serviceId || !resState.barberId;
+    let block = null;
+    if(!disabled){
+      const slots = slotsDisponibles(dtStr, resState.barberId, resState.serviceId);
+      if(!slots.length){
+        block = bloqueoVisible(dtStr, resState.barberId);
+        if(!block) disabled = true;
+      }
+    }
+    const isSel = resState.date === dtStr;
+    const isToday = dtStr === todayISO;
+    const label = fmtDateLong(dtStr) + (block ? ' — '+bloqueoTexto(block) : '');
+    html += `<button type="button"
+      class="res-cal-day ${isSel?'sel':''} ${isToday?'today':''}"
+      data-date="${dtStr}"
+      ${disabled?'disabled aria-disabled="true"':''}
+      ${block?`title="${esc(bloqueoTexto(block))}" style="opacity:.55;text-decoration:line-through"`:''}
+      aria-label="${esc(label)}">${d}</button>`;
+  }
+  resCalGrid.innerHTML = html;
+  const now = businessDateObject(todayISO);
+  resCalPrev.disabled = (y === now.getUTCFullYear() && m === now.getUTCMonth());
+  const maxD = businessDateObject(shiftBusinessISO(todayISO,diasMax));
+  resCalNext.disabled = (y*12+m) >= (maxD.getUTCFullYear()*12+maxD.getUTCMonth());
+}
+function renderTimes(){
+  const empty = txt => { resTimesGrid.innerHTML = `<div class="res-times-empty" style="grid-column:1/-1">${esc(txt)}</div>`; };
+  if(!resState.date){ empty('Elige una fecha para ver horarios.'); return; }
+  if(ocupacionError){ empty('No pudimos consultar la disponibilidad. Intenta de nuevo más tarde.'); return; }
+  if(!ocupacionReady){ empty('Consultando horarios disponibles…'); return; }
+  const slots = slotsDisponibles(resState.date, resState.barberId, resState.serviceId);
+  if(!slots.length){
+    const bl = bloqueoVisible(resState.date, resState.barberId);
+    if(bl){ empty(bloqueoTexto(bl)); }
+    else if(resState.date === businessDateISO()){ empty('No quedan horarios para hoy. Prueba otro día.'); }
+    else { empty('No hay horarios disponibles. Elige otro día.'); }
+    resState.time = null;
+    return;
+  }
+  if(resState.time && !slots.includes(resState.time)) resState.time = null;
+  resTimesGrid.innerHTML = slots.map(s=>`
+    <button type="button" class="res-time ${resState.time===s?'sel':''}" data-time="${s}" aria-pressed="${resState.time===s?'true':'false'}">${s}</button>
+  `).join('');
+}
+function selectTime(t){
+  resState.time = t;
+  resTimesGrid.querySelectorAll('.res-time').forEach(btn=>{
+    const on = btn.dataset.time === t;
+    btn.classList.toggle('sel', on);
+    btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+  });
+  updateNav();
+}
+
+function renderSummary(){
+  const svc = getService(resState.serviceId);
+  const bar = getBarber(resState.barberId);
+  const rows = [];
+  if(svc) rows.push({
+    k:'Servicio',
+    v:`${esc(svc.nombre)}${svc.descripcion?`<small>${esc(svc.descripcion)}</small>`:''}<span class="extra">${esc([svc.precio,svc.duracion].filter(Boolean).join(' · '))}</span>`,
+    goto:'servicios'
+  });
+  if(bar) rows.push({ k:'Barbero', v:`${esc(bar.nombre)}${bar.rol?`<small>${esc(bar.rol)}</small>`:''}`, goto:'barberos' });
+  if(resState.date) rows.push({
+    k:'Fecha',
+    v:`${esc(fmtDateLong(resState.date))}${resState.time?`<span class="extra">${esc(resState.time)} h</span>`:''}`,
+    goto:'calendario'
+  });
+  if(resState.name || resState.phone) rows.push({
+    k:'Cliente',
+    v:`${esc(resState.name||'—')}<small>${esc(resState.phone||'—')}${resState.email?' · '+esc(resState.email):''}${resState.notes?' · '+esc(resState.notes):''}</small>`,
+    goto:'datos'
+  });
+  resSummary.innerHTML = rows.map(r=>`
+    <button type="button" class="res-summary-row" data-goto="${r.goto}">
+      <span class="k">${r.k}</span>
+      <span class="v">${r.v}</span>
+      <span class="edit">Editar</span>
+    </button>`).join('');
+}
+
+function updateStepUI(){
+  const idx = RES_STEPS_ORDER.indexOf(resState.step);
+  resSteps.querySelectorAll('.res-step').forEach(el=>{
+    const stepIdx = RES_STEPS_ORDER.indexOf(el.dataset.step);
+    el.classList.toggle('active', stepIdx === idx);
+    el.classList.toggle('done', stepIdx < idx);
+    el.setAttribute('aria-selected', stepIdx === idx ? 'true' : 'false');
+  });
+  resBody.querySelectorAll('.res-pane').forEach(p=>{
+    p.classList.toggle('active', p.dataset.pane === resState.step);
+  });
+  const titles = {
+    servicios:{eyebrow:'Reserva · Paso 1 de 5',title:'Elige tu servicio'},
+    barberos: {eyebrow:'Reserva · Paso 2 de 5',title:'Elige tu barbero'},
+    calendario:{eyebrow:'Reserva · Paso 3 de 5',title:'Fecha y hora'},
+    datos:    {eyebrow:'Reserva · Paso 4 de 5',title:'Tus datos'},
+    resumen:  {eyebrow:'Reserva · Paso 5 de 5',title:'Resumen'},
+    exito:    {eyebrow:'Reserva · Confirmada',title:'¡Listo!'}
+  };
+  const t = titles[resState.step] || titles.servicios;
+  resEyebrow.textContent = t.eyebrow;
+  resTitle.textContent = t.title;
+  const isSuccess = resState.step === 'exito';
+  resSteps.style.display = isSuccess ? 'none' : '';
+  resFoot.style.display = isSuccess ? 'none' : '';
+  if(isSuccess) setFootErr('');
+  resBackBtn.innerHTML = (resState.step === 'servicios')
+    ? '<i class="fas fa-xmark"></i> Cerrar'
+    : '<i class="fas fa-arrow-left"></i> Regresar';
+  if(resState.step === 'resumen'){
+    resNextBtn.classList.add('res-final');
+    resNextBtn.innerHTML = '<i class="fas fa-check"></i> Reservar cita';
+  } else {
+    resNextBtn.classList.remove('res-final');
+    resNextBtn.innerHTML = 'Continuar <i class="fas fa-arrow-right"></i>';
+  }
+  updateNav();
+}
+
+function updateNav(){
+  let ok = false;
+  switch(resState.step){
+    case 'servicios':  ok = !!resState.serviceId; break;
+    case 'barberos':   ok = !!resState.barberId; break;
+    case 'calendario': ok = !!resState.date && !!resState.time; break;
+    case 'datos':      ok = !!resState.name.trim() && !!resState.phone.trim(); break;
+    case 'resumen':    ok = !resState.saving; break;
+  }
+  resNextBtn.disabled = !ok;
+  resSteps.querySelectorAll('.res-step').forEach(el=>{
+    const k = el.dataset.step;
+    let canGo = false;
+    if(k==='servicios') canGo = true;
+    else if(k==='barberos') canGo = !!resState.serviceId;
+    else if(k==='calendario') canGo = !!resState.serviceId && !!resState.barberId;
+    else if(k==='datos') canGo = !!resState.serviceId && !!resState.barberId && !!resState.date && !!resState.time;
+    else if(k==='resumen') canGo = !!resState.serviceId && !!resState.barberId && !!resState.date && !!resState.time && !!resState.name && !!resState.phone;
+    el.disabled = el.classList.contains('active') ? false : !canGo;
+  });
+}
+
+function gotoStep(step){
+  if(!RES_STEPS_ORDER.includes(step)) return;
+  setFootErr('');
+  resState.step = step;
+  if(step==='barberos'){
+    if(unsubscribeOcupacion){unsubscribeOcupacion();unsubscribeOcupacion=null;}
+    ocupacionQueryKey=''; ocupacion=[]; ocupacionReady=false;
+    renderBarbers();
+  }
+  if(step==='calendario'){
+    if(fsReady() && resState.barberId) startRealtime(window.firebaseDb,resState.barberId);
+    renderCalendar(); renderTimes();
+  }
+  if(step==='resumen') renderSummary();
+  updateStepUI();
+  resBody.scrollTop = 0;
+}
+
+function openReservation(opts){
+  opts = opts || {};
+  if(!canBook()) return;
+  if(unsubscribeOcupacion){unsubscribeOcupacion();unsubscribeOcupacion=null;}
+  ocupacionQueryKey=''; ocupacion=[]; ocupacionReady=false;
+  lastFocusedEl = document.activeElement;
+  resState.serviceId = getService(opts.serviceId) ? opts.serviceId : null;
+  resState.barberId  = getBarber(opts.barberId) ? opts.barberId : null;
+  resState.date = null; resState.time = null;
+  resState.name = ''; resState.phone = ''; resState.email = ''; resState.notes = '';
+  resState.bookingId = null; resState.saving = false;
+  resDataErr.textContent = ''; setFootErr('');
+  resName.value=''; resPhone.value=''; resEmail.value=''; resNotes.value='';
+  if(opts.mode==='service' && resState.serviceId){
+    resState.step = 'barberos';
+    if(resState.barberId && !barberOffers(getBarber(resState.barberId), resState.serviceId)) resState.barberId = null;
+  } else {
+    resState.step = 'servicios';
+  }
+  calView = businessDateObject(); calView.setUTCDate(1);
+  renderServices();
+  renderBarbers();
+  renderCalendar();
+  renderTimes();
+  updateStepUI();
+  resModal.classList.add('open');
+  resModal.setAttribute('aria-hidden','false');
+  document.body.classList.add('no-scroll');
+  setTimeout(()=>{
+    const el = resModal.querySelector('.res-pane.active button, .res-close');
+    el && el.focus();
+  }, 80);
+}
+function closeReservation(){
+  if(unsubscribeOcupacion){ unsubscribeOcupacion(); unsubscribeOcupacion=null; }
+  ocupacionQueryKey=''; ocupacionReady=false; ocupacionError=false; ocupacion=[];
+  resModal.classList.remove('open');
+  resModal.setAttribute('aria-hidden','true');
+  const anyOpen = document.querySelector('.modal.open, .lightbox.open');
+  if(!anyOpen) document.body.classList.remove('no-scroll');
+  if(lastFocusedEl && lastFocusedEl.focus) lastFocusedEl.focus();
+}
+
+resSvcList.addEventListener('click', e=>{
+  const b = e.target.closest('.res-svc'); if(!b) return;
+  selectService(b.dataset.svc);
+});
+resBarberList.addEventListener('click', e=>{
+  const b = e.target.closest('.res-barber'); if(!b) return;
+  selectBarber(b.dataset.barber);
+});
+resCalGrid.addEventListener('click', e=>{
+  const b = e.target.closest('.res-cal-day[data-date]'); if(!b || b.disabled) return;
+  selectDate(b.dataset.date);
+});
+resTimesGrid.addEventListener('click', e=>{
+  const b = e.target.closest('.res-time'); if(!b) return;
+  selectTime(b.dataset.time);
+});
+resSummary.addEventListener('click', e=>{
+  const b = e.target.closest('.res-summary-row'); if(!b) return;
+  gotoStep(b.dataset.goto);
+});
+resSteps.addEventListener('click', e=>{
+  const b = e.target.closest('.res-step'); if(!b || b.disabled) return;
+  gotoStep(b.dataset.step);
+});
+
+resClose.addEventListener('click', closeReservation);
+resModal.addEventListener('click', e=>{ if(e.target === resModal) closeReservation(); });
+
+document.addEventListener('keydown', e=>{
+  if(!resModal.classList.contains('open')) return;
+  if(e.key === 'Escape'){ closeReservation(); return; }
+  if(e.key === 'Tab'){
+    const f = [...resModal.querySelectorAll('a[href],button:not([disabled]),input,textarea,[tabindex]:not([tabindex="-1"])')].filter(x=>x.offsetParent!==null);
+    if(!f.length) return;
+    const first = f[0], last = f[f.length-1];
+    if(e.shiftKey && document.activeElement === first){ e.preventDefault(); last.focus(); }
+    else if(!e.shiftKey && document.activeElement === last){ e.preventDefault(); first.focus(); }
+  }
+});
+
+resBackBtn.addEventListener('click', ()=>{
+  const idx = RES_STEPS_ORDER.indexOf(resState.step);
+  if(idx <= 0){ closeReservation(); return; }
+  gotoStep(RES_STEPS_ORDER[idx-1]);
+});
+resNextBtn.addEventListener('click', ()=>{
+  const idx = RES_STEPS_ORDER.indexOf(resState.step);
+  if(resState.step === 'datos'){
+    const name = resName.value.trim(), phone = resPhone.value.trim();
+    const normalizedPhone = normalizeMxPhone(phone);
+    resState.name = name; resState.phone = normalizedPhone ? '+'+normalizedPhone : phone;
+    resState.email = resEmail.value.trim();
+    resState.notes = resNotes.value.trim();
+    if(!name){ resDataErr.textContent = 'Escribe tu nombre.'; return; }
+    if(name.length > 80){ resDataErr.textContent = 'El nombre no puede superar 80 caracteres.'; return; }
+    if(!phone){ resDataErr.textContent = 'Escribe tu teléfono.'; return; }
+    if(!isValidPhoneInput(phone)){
+      resDataErr.textContent = 'Introduce un teléfono válido con lada internacional o 10 dígitos nacionales.'; return;
+    }
+    if(resEmail.value.trim().length > 120){ resDataErr.textContent = 'El correo no puede superar 120 caracteres.'; return; }
+    if(resNotes.value.trim().length > 300){ resDataErr.textContent = 'Las notas no pueden superar 300 caracteres.'; return; }
+    if(resEmail.value.trim() && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(resEmail.value.trim())){
+      resDataErr.textContent = 'Introduce un correo electrónico válido o deja el campo vacío.'; return;
+    }
+    resDataErr.textContent = '';
+  }
+  if(resState.step === 'resumen'){ confirmReservation(); return; }
+  if(idx < RES_STEPS_ORDER.length - 1) gotoStep(RES_STEPS_ORDER[idx+1]);
+});
+[resName, resPhone, resEmail, resNotes].forEach(inp=>{
+  inp.addEventListener('input', ()=>{
+    resState.name = resName.value.trim();
+    resState.phone = resPhone.value.trim();
+    resState.email = resEmail.value.trim();
+    resState.notes = resNotes.value.trim();
+    updateNav();
+    if(resState.step === 'resumen') renderSummary();
+  });
+});
+resCalPrev.addEventListener('click', ()=>{ calView.setUTCMonth(calView.getUTCMonth()-1); calView.setUTCDate(1); renderCalendar(); });
+resCalNext.addEventListener('click', ()=>{ calView.setUTCMonth(calView.getUTCMonth()+1); calView.setUTCDate(1); renderCalendar(); });
+
+function fillTemplate(tpl, c){
+  return String(tpl||'')
+    .replace(/\{\{cliente\}\}/g, c.cliente).replace(/\{\{id\}\}/g, c.id)
+    .replace(/\{\{servicio\}\}/g, c.servicio).replace(/\{\{fecha\}\}/g, fmtDateLong(c.fecha))
+    .replace(/\{\{hora\}\}/g, c.hora).replace(/\{\{barbero\}\}/g, c.barbero);
+}
+
+async function confirmReservation(){
+  if(resState.saving) return;
+  const svc = getService(resState.serviceId);
+  const bar = getBarber(resState.barberId);
+  if(!svc || !bar || !resState.date || !resState.time || !resState.name || !resState.phone){
+    setFootErr('Faltan datos para completar la reserva.');
+    return;
+  }
+  if(serviceBookingIssue(svc)) { setFootErr(serviceBookingIssue(svc)); return; }
+  if(!isValidPhoneInput(resState.phone)) { setFootErr('Introduce un teléfono válido con lada internacional o 10 dígitos nacionales.'); return; }
+  const normalizedPhone=normalizeMxPhone(resState.phone);
+  resState.phone='+'+normalizedPhone;
+  if(String(resState.name).length > 80 || String(resState.email||'').length > 120 || String(resState.notes||'').length > 300){
+    setFootErr('Revisa el límite de caracteres del nombre, correo o notas.');
+    return;
+  }
+  const phoneDigits=String(resState.phone).replace(/\D/g,'').length;
+  if(phoneDigits < 10 || phoneDigits > 15 || !/^[0-9+() .-]{10,20}$/.test(String(resState.phone))){
+    setFootErr('Introduce un teléfono válido con entre 10 y 15 dígitos.');
+    return;
+  }
+  if(resState.email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(String(resState.email))){
+    setFootErr('Introduce un correo electrónico válido o deja el campo vacío.');
+    return;
+  }
+  if(!fsReady()){ setFootErr('No hay conexión con el sistema de reservas. Intenta más tarde.'); return; }
+  if(!slotsDisponibles(resState.date, bar.id, svc.id).includes(resState.time)){
+    resState.time = null;
+    gotoStep('calendario');
+    setFootErr('Ese horario acaba de ocuparse. Elige otro.');
+    return;
+  }
+  let bookingId;
+  try{ bookingId=generarIdCita(); }
+  catch(error){ console.error('No se pudo generar el ID de la reserva',error); setFootErr('Este navegador no permite generar una reserva segura. Intenta desde otro navegador actualizado.'); return; }
+  const nowIso = new Date().toISOString();
+  const cita = {
+    id: bookingId,
+    cliente: resState.name,
+    tel: resState.phone,
+    mail: resState.email || '',
+    servicio: svc.nombre,
+    servicioId: svc.id,
+    precio: svc.precio || '',
+    duracion: svc.duracion || '',
+    duracionMin: Number(svc.duracionMin) || 30,
+    barbero: bar.nombre,
+    barberoId: bar.id,
+    fecha: resState.date,
+    hora: resState.time,
+    nota: resState.notes || '',
+    estado: 'pendiente',
+    creada: nowIso,
+    recordado: false,
+    origen: 'web',
+    clienteAvisado: false,
+    historial: [{ estado:'creada', fecha:nowIso, nota:'Reserva desde web' }]
+  };
+  const locks=lockDescriptors(cita);
+  if(!locks.length || locks.length>16){ setFootErr('No se pudo validar la duración de este servicio para reservar en línea.'); return; }
+  cita.slotLockIds=locks.map(x=>x.id);
+  resState.saving = true; setFootErr(''); updateNav();
+  try{
+    const db=window.firebaseDb;
+    const citaRef=db.collection('citas').doc(bookingId);
+    const lockRefs=locks.map(x=>db.collection('reservas_publicas').doc(x.id));
+    await db.runTransaction(async tx=>{
+      const snapshots=[];
+      for(const ref of lockRefs) snapshots.push(await tx.get(ref));
+      if(snapshots.some(x=>x.exists)) throw new Error('SLOT_TAKEN');
+      tx.set(citaRef,cita);
+      locks.forEach((lock,i)=>tx.set(lockRefs[i],{
+        fecha:lock.fecha,barberoId:lock.barberoId,inicio:lock.inicio,fin:lock.fin,
+        citaId:bookingId,creada:nowIso
+      }));
+    });
+  }catch(err){
+    console.error('Error guardando cita', err);
+    resState.saving = false; updateNav();
+    if(String(err?.message||'').includes('SLOT_TAKEN')){
+      setFootErr('Ese horario acaba de ocuparse. Elige otro.');
+      return;
+    }
+    if(String(err?.message||'').includes('ID_COLLISION')){
+      setFootErr('No pudimos generar un identificador único. Intenta reservar nuevamente.');
+      return;
+    }
+    setFootErr('No pudimos guardar tu reserva. Intenta de nuevo.');
+    return;
+  }
+  resState.saving = false;
+  resState.bookingId = bookingId;
+  resSuccessId.textContent = bookingId;
+  const tpl = state.reservas?.mensajes?.exito;
+  resSuccessNote.textContent = tpl ? fillTemplate(tpl, cita) : RES_SUCCESS_DEFAULT;
+  const waConfig = resolveWhatsAppConfig();
+  resWaBtn.hidden = !waConfig;
+  resState.step = 'exito';
+  updateStepUI();
+  resBody.scrollTop = 0;
+  resWaBtn.onclick = () => {
+    const lines = [
+      '*NUEVA RESERVA*','',
+      `ID: ${bookingId}`,
+      `Servicio: ${cita.servicio}${(cita.precio||cita.duracion)?` (${[cita.precio,cita.duracion].filter(Boolean).join(' · ')})`:''}`,
+      `Barbero: ${cita.barbero}`,
+      `Fecha: ${fmtDateLong(cita.fecha)}`,
+      `Hora: ${cita.hora} h`,'',
+      `Cliente: ${cita.cliente}`,
+      `Teléfono: ${cita.tel}`
+    ];
+    if(cita.mail) lines.push(`Correo: ${cita.mail}`);
+    if(cita.nota) lines.push(`Notas: ${cita.nota}`);
+    lines.push('', 'Confirmo mi cita. ¡Gracias!');
+    const currentDestination = resolveWhatsAppConfig();
+    if(!currentDestination){
+      alert('La barbería todavía no tiene un WhatsApp configurado.');
+      return;
+    }
+    const target = currentDestination.number
+      ? `https://wa.me/${currentDestination.number}?text=${encodeURIComponent(lines.join('\n'))}`
+      : currentDestination.url;
+    window.open(target, '_blank', 'noopener');
+    closeReservation();
+  };
+}
+
+const lb = $('lightbox'), lbImg = $('lbImg'), lbCap = $('lbCap'), lbCnt = $('lbCount');
+let lbItems = [], lbIndex = 0, lbLast = null, lbBound = false;
+
+function lbShow(n){
+  if(!lbItems.length) return;
+  lbIndex = (n + lbItems.length) % lbItems.length;
+  const it = lbItems[lbIndex], im = it.querySelector('img');
+  lbImg.src = im.src.replace(/w=\d+/,'w=1600'); lbImg.alt = im.alt;
+  lbCap.textContent = it.querySelector('.tag')?.textContent || im.alt;
+  lbCnt.textContent = pad2(lbIndex+1)+' / '+pad2(lbItems.length);
+}
+function lbOpen(n){
+  lbLast = document.activeElement; lbShow(n);
+  lb.classList.add('open'); lb.setAttribute('aria-hidden','false');
+  document.body.classList.add('no-scroll'); $('lbClose').focus();
+}
+function lbClose(){
+  lb.classList.remove('open'); lb.setAttribute('aria-hidden','true');
+  document.body.classList.remove('no-scroll'); lbLast?.focus?.();
+}
+function initLightbox(){
+  lbItems = [...document.querySelectorAll('#galleryGrid .g-item')];
+  lbItems.forEach(it=>{
+    it.tabIndex = 0; it.setAttribute('role','button');
+    it.setAttribute('aria-label','Ampliar imagen: '+(it.querySelector('img')?.alt||''));
+  });
+  if(lbBound) return;
+  lbBound = true;
+  $('lbClose').onclick = lbClose;
+  $('lbPrev').onclick = ()=>lbShow(lbIndex-1);
+  $('lbNext').onclick = ()=>lbShow(lbIndex+1);
+  lb.addEventListener('click', e=>{ if(e.target===lb || e.target.classList.contains('lb-stage')) lbClose(); });
+  document.addEventListener('keydown', e=>{
+    if(!lb.classList.contains('open')) return;
+    if(e.key==='Escape') lbClose();
+    else if(e.key==='ArrowLeft') lbShow(lbIndex-1);
+    else if(e.key==='ArrowRight') lbShow(lbIndex+1);
+  });
+  let x0 = null;
+  lb.addEventListener('touchstart', e=>{ x0 = e.touches[0].clientX; }, {passive:true});
+  lb.addEventListener('touchend', e=>{
+    if(x0===null) return;
+    const dx = e.changedTouches[0].clientX - x0; x0 = null;
+    if(Math.abs(dx)>50) lbShow(lbIndex+(dx<0?1:-1));
+  });
+}
+
+document.addEventListener('click', e=>{
+  const bk = e.target.closest('[data-res-book]');
+  if(bk && !bk.closest('#resModal')){
+    e.preventDefault();
+    const mode = bk.dataset.resBook;
+    const opts = { mode };
+    if(mode==='service') opts.serviceId = bk.dataset.svcId;
+    if(mode==='barber')  opts.barberId  = bk.dataset.barberId;
+    openReservation(opts);
+    return;
+  }
+  const svc = e.target.closest('.svc');
+  if(svc && !e.target.closest('a')){
+    if(svc.dataset.svcId) openReservation({ mode:'service', serviceId:svc.dataset.svcId });
+    return;
+  }
+  const bar = e.target.closest('.barber');
+  if(bar && !e.target.closest('a')){
+    if(bar.dataset.barberId) openReservation({ mode:'barber', barberId:bar.dataset.barberId });
+    return;
+  }
+  const gi = e.target.closest('.g-item');
+  if(gi){ const n = lbItems.indexOf(gi); if(n>=0) lbOpen(n); return; }
+  const a = e.target.closest('a[href^="#"]');
+  if(a){
+    const h = a.getAttribute('href');
+    if(h.length>1){
+      let t = null; try{ t = document.querySelector(h); }catch(_){}
+      if(t){ e.preventDefault(); t.scrollIntoView({behavior:'smooth',block:'start'}); }
+    }
+  }
+});
+document.addEventListener('keydown', e=>{
+  if(e.key!=='Enter' && e.key!==' ') return;
+  const gi = e.target.closest && e.target.closest('.g-item');
+  if(gi){ e.preventDefault(); const n = lbItems.indexOf(gi); if(n>=0) lbOpen(n); }
+});
+
+(function(){
+  // Estilo 1: mantener siempre el tema claro, sin seguir la apariencia del dispositivo.
+  document.documentElement.classList.remove('theme-dark');
+  document.documentElement.classList.add('theme-light');
+})();
+
+(function(){
+  const header=$('header');
+  function update(){ if(window.scrollY>40) header.classList.add('scrolled'); else header.classList.remove('scrolled'); }
+  update();
+  window.addEventListener('scroll',update,{passive:true});
+})();
+
+const burger=$('burger'), nav=$('nav');
+function setMenu(open){
+  nav.classList.toggle('open',open);
+  burger.setAttribute('aria-expanded',open);
+  document.body.classList.toggle('no-scroll',open);
+  const i=burger.querySelector('i');i.classList.toggle('fa-bars',!open);i.classList.toggle('fa-xmark',open);
+}
+burger.addEventListener('click',()=>setMenu(!nav.classList.contains('open')));
+nav.addEventListener('click',e=>{ if(e.target.closest('a')) setMenu(false); });
+
+(function(){
+  const panel=$('hoursPanel'), btn=$('hoursBtn'), btnTxt=$('hoursBtnTxt');
+  function setOpen(o){
+    panel.classList.toggle('open',o);
+    btn.setAttribute('aria-expanded',o);
+    btnTxt.textContent=o?'Ocultar horarios':'Ver horarios';
+  }
+  btn.addEventListener('click',()=>setOpen(!panel.classList.contains('open')));
+  $('footerHours').addEventListener('click',()=>{
+    setOpen(true);
+    const el=$('horario'); if(el && !el.hidden) el.scrollIntoView({behavior:'smooth',block:'center'});
+  });
+  setInterval(()=>{ if(configured) renderStatus(); }, 60000);
+})();
+
+(function(){
+  const stack=[]; let lastFocus=null;
+  const FOCUSABLE='a[href],button:not([disabled]),input,textarea,[tabindex]:not([tabindex="-1"])';
+  function open(id){
+    const m=$(id); if(!m||stack.includes(m)) return;
+    if(!stack.length) lastFocus=document.activeElement;
+    m.classList.add('open');m.setAttribute('aria-hidden','false');
+    m.style.zIndex=200+stack.length*2; stack.push(m);
+    document.body.classList.add('no-scroll');
+    setTimeout(()=>m.querySelector('[data-close]')?.focus(),50);
+  }
+  function close(m){
+    m=m||stack[stack.length-1]; if(!m) return;
+    m.classList.remove('open');m.setAttribute('aria-hidden','true');
+    const i=stack.indexOf(m); if(i>=0) stack.splice(i,1);
+    if(!stack.length){document.body.classList.remove('no-scroll');lastFocus?.focus?.()}
+  }
+  document.addEventListener('click',e=>{
+    const o=e.target.closest('[data-open]');
+    if(o){ e.preventDefault(); open(o.dataset.open); return; }
+    const c=e.target.closest('[data-close]'); if(c){close(c.closest('.modal'));return}
+    if(e.target.classList?.contains('modal')) close(e.target);
+  });
+  document.addEventListener('keydown',e=>{
+    if(!stack.length) return;
+    if(e.key==='Escape') close();
+    if(e.key==='Tab'){
+      const f=[...stack[stack.length-1].querySelectorAll(FOCUSABLE)].filter(x=>x.offsetParent!==null);
+      if(!f.length) return;
+      const first=f[0], last=f[f.length-1];
+      if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}
+      else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}
+    }
+  });
+})();
+
+function cacheSections(){
+  SEC.hero=document.querySelector('.hero-monument');
+  SEC.datos=document.querySelector('.data-monument');
+  SEC.servicios=$('servicios'); SEC.galeria=$('galeria'); SEC.barberos=$('barberos');
+  SEC.resenas=$('resenas'); SEC.cta=$('reservar'); SEC.ubicacion=$('ubicacion');
+  SEC.acerca=$('acerca'); SEC.footer=$('footer');
+}
+function renderLogo(el){
+  const m=state.marca||{}, mark=el.querySelector('.logo-mark'), text=el.querySelector('.logo-text')||el.querySelector('span:nth-child(2)');
+  if(mark){
+    if(m.logoImagen) mark.innerHTML=`<img src="${esc(safeImg(m.logoImagen))}" alt="">`;
+    else mark.innerHTML='';
+  }
+  if(text){
+    const name=esc(m.nombre||''), tagline=esc(m.eslogan||'');
+    text.innerHTML=`${name}<small>${tagline}</small>`;
+  }
+}
+function renderBrandImage(el, logoImagen){
+  if(!el) return;
+  el.innerHTML=logoImagen?`<img src="${esc(safeImg(logoImagen))}" alt="">`:'';
+}
+function renderMarca(){
+  document.querySelectorAll('.logo').forEach(renderLogo);
+  const m=state.marca||{}, name=String(m.nombre||'').trim(), parts=name.split(/\s*&\s*/);
+  renderBrandImage(document.querySelector('.footer-brand-mark'),m.logoImagen);
+  const brandName=document.querySelector('.footer-brand-name');
+  const dynamicBrandName=String(m.nombre||'').trim();
+  document.querySelectorAll('#reservar.watermark-section, #footer.watermark-section').forEach(el=>el.setAttribute('data-watermark',dynamicBrandName));
+  if(brandName) brandName.innerHTML=name?`${esc(parts[0]||name)}${parts[1]?` <span class="amp">&</span> ${esc(parts.slice(1).join(' & '))}`:''}`:'';
+  const brandTag=document.querySelector('.footer-brand-tag'); if(brandTag) brandTag.textContent=m.eslogan||'';
+  const copyright=document.querySelector('#footerCopyrightName'); if(copyright) copyright.textContent=name;
+}
+function renderHero(){
+  const h=state.hero||{}, m=state.marca||{};
+  const section=document.querySelector('.hero-monument'); if(!section)return;
+  renderBrandImage(section.querySelector('.brand-mark-hero'),m.logoImagen);
+  const name=m.nombre||'';
+  const parts=name.split(/\s*&\s*/);
+  const title=section.querySelector('.brand-name');
+  if(title) title.innerHTML=name?`<span class="line-1">${esc(parts[0]||name)}</span><span class="line-2">${parts[1]?`<span class="amp">&</span> ${esc(parts.slice(1).join(' & '))}`:''}</span>`:'';
+  const tag=section.querySelector('.brand-tagline'); if(tag) tag.textContent=m.eslogan||'';
+  const eyebrow=document.querySelector('.intro-band .intro-eyebrow');
+  const eyebrowText=String(h.frase||'').trim();
+  if(eyebrow){eyebrow.textContent=eyebrowText;eyebrow.hidden=!eyebrowText;}
+  const sub=section.querySelector('.hero-subtitle'); if(sub) sub.innerHTML=h.titulo?renderHeroTitulo(h.titulo):'';
+  const lead=section.querySelector('.hero-lead'); if(lead) lead.textContent=h.lead||'';
+  const img=section.querySelector('.hero-image-full img'); if(img){ if(h.imagen){img.src=safeImg(h.imagen);img.parentElement.hidden=false;} else {img.removeAttribute('src');img.parentElement.hidden=true;} }
+  const cap=section.querySelector('.caption'); if(cap){cap.textContent=h.caption||'';cap.hidden=!h.caption;}
+  hideIfEmpty(SEC.hero,!!(m.nombre||h.frase||h.titulo||h.lead||h.imagen||m.eslogan));
+}
+function renderNumero(raw){
+  raw=String(raw||''); const m=raw.match(/^(.*?[0-9A-Za-z])([^0-9A-Za-z.\s][\s\S]*)$/);
+  return m?esc(m[1])+'<span class="red">'+esc(m[2])+'</span>':esc(raw);
+}
+function renderDatos(){
+  const grid=document.querySelector('.data-grid'), list=(state.datos||[]).filter(x=>x&&(x.numero||x.etiqueta));
+  hideIfEmpty(SEC.datos,list.length); if(!grid)return;
+  grid.innerHTML=list.map(d=>`<div class="data-cell"><span class="num">${renderNumero(d.numero)}</span><span class="lbl">${esc(d.etiqueta||'')}</span></div>`).join('');
+}
+function renderServicios(){
+  const grid=document.querySelector('#servicios .svc-list'), list=getServicios();
+  hideIfEmpty(SEC.servicios,list.length); if(!grid)return;
+  grid.innerHTML=list.map((s,i)=>`<article class="svc" data-svc-id="${esc(s.id)}">
+    <div class="svc-img">${s.imagen?`<img loading="lazy" src="${esc(safeImg(s.imagen))}" alt="${esc(s.nombre)}">`:''}</div>
+    <span class="svc-num">${esc(s.numero||String(i+1).padStart(2,'0'))}</span>
+    <div class="svc-name">${esc(s.nombre)}<small>${esc(s.descripcion||'')}</small><span class="svc-price-mobile">${esc(s.precio||'')}</span></div>
+    <span class="svc-price">${esc(s.precio||'')}</span>
+    <div class="svc-side"><span class="svc-duration">${esc(s.duracion||'')}</span><a class="svc-book" href="#reservar" data-res-book="service" data-svc-id="${esc(s.id)}">Reservar <i class="fas fa-arrow-right"></i></a></div>
+  </article>`).join('');
+}
+function renderGaleria(){
+  const grid=document.querySelector('#galeria .gallery'), list=(state.galeria||[]).filter(x=>x&&x.url);
+  hideIfEmpty(SEC.galeria,list.length); if(!grid)return;
+  grid.innerHTML=list.map(g=>`<div class="g-item"><img loading="lazy" src="${esc(safeImg(g.url))}" alt="${esc(g.tag||'Galería')}">${g.tag?`<span class="tag">${esc(g.tag)}</span>`:''}</div>`).join('');
+  initLightbox();
+}
+function renderBarberos(){
+  const grid=document.querySelector('#barberos .barbers'), list=getBarberos();
+  hideIfEmpty(SEC.barberos,list.length); if(!grid)return;
+  grid.innerHTML=list.map((b,i)=>`<article class="barber" data-barber-id="${esc(b.id)}">
+    <div class="b-photo">${b.foto?`<img loading="lazy" src="${esc(safeImg(b.foto))}" alt="${esc(b.nombre)}">`:''}${b.tag?`<span class="tag">${esc(b.tag)}</span>`:''}</div>
+    <div class="b-info"><h3 class="b-name">${esc(b.nombre)}</h3><span class="b-role">${esc(b.rol||'Barbero')}</span>
+    ${b.especialidad?`<ul class="b-skills"><li><span>Especialidad</span><span>${esc(b.especialidad)}</span></li></ul>`:''}
+    <a href="#reservar" class="b-link" data-res-book="barber" data-barber-id="${esc(b.id)}"><span class="b-link-label">Reservar con ${esc(String(b.nombre).trim().split(/\s+/)[0])}</span> <i class="fas fa-arrow-right"></i></a></div></article>`).join('');
+}
+function renderResenas(){
+  const data=state.resenas||{}, list=(Array.isArray(data.items)?data.items:[]).filter(r=>r&&String(r.texto||'').trim()).slice(0,3);
+  hideIfEmpty(SEC.resenas,list.length>0);
+  const avg=list.length?list.reduce((a,r)=>a+Math.max(1,Math.min(5,Number(r.estrellas)||5)),0)/list.length:0;
+  const big=document.querySelector('.rating-sum .big'), stars=document.querySelector('.rating-sum .stars');
+  if(big)big.textContent=list.length?avg.toFixed(1):''; if(stars)stars.textContent=list.length?'★'.repeat(Math.round(avg))+'☆'.repeat(5-Math.round(avg)):'';
+  const grid=document.querySelector('#resenas .review-list'); if(!grid)return;
+  grid.innerHTML=list.map((r,i)=>`<article class="review-item"><span class="review-ref">R-${String(i+1).padStart(3,'0')}</span><div class="review-body"><blockquote>"${esc(r.texto)}"</blockquote><div class="review-meta"><span class="review-stars">${'★'.repeat(Math.max(1,Math.min(5,Number(r.estrellas)||5)))}</span><span class="review-author"><strong>${esc(r.nombre||'Cliente')}</strong></span></div></div></article>`).join('');
+
+  const mapsUrl=String(state.ubicacion?.mapaUrl||'').trim();
+  const placeId=String(state.ubicacion?.googlePlaceId||'').trim();
+  const validUrl=value=>/^https?:\/\//i.test(value);
+  const writeUrl=placeId
+    ? 'https://search.google.com/local/writereview?placeid='+encodeURIComponent(placeId)
+    : '';
+  const allUrl=validUrl(mapsUrl)
+    ? mapsUrl
+    : (placeId?'https://search.google.com/local/reviews?placeid='+encodeURIComponent(placeId):'');
+  const writeLink=document.getElementById('reviewWriteLink');
+  const allLink=document.getElementById('reviewAllLink');
+  if(writeLink){writeLink.href=writeUrl||'#';writeLink.hidden=!writeUrl;}
+  if(allLink){allLink.href=allUrl||'#';allLink.hidden=!allUrl;}
+  const actions=document.querySelector('.review-google-actions');
+  if(actions)actions.hidden=!(writeUrl||allUrl);
+}
+function renderCta(){
+  const c=state.cta||{}, h=document.querySelector('#reservar .cta-band, .cta-band');
+  if(!h)return;
+  const title=h.querySelector('h2'), p=h.querySelector('p');
+  if(title)title.innerHTML=c.titulo?renderHeroTitulo(c.titulo):'Reserva tu cita';
+  if(p)p.textContent=c.texto||'Elige tu servicio y horario disponible.';
+  const phoneLink=h.querySelector('[data-cta-phone]'), phone=String(state.ubicacion?.telefono||'').trim();
+  const callHref=phoneHref(phone);if(phoneLink){phoneLink.hidden=!callHref;if(callHref)phoneLink.href=callHref;else phoneLink.removeAttribute('href');}
+  hideIfEmpty(SEC.cta,canBook()||!!c.titulo||!!c.texto||!!callHref);
+}
+function renderUbicacion(){
+  const u=state.ubicacion||{}, section=$('ubicacion'); if(!section)return;
+  const cells=section.querySelectorAll('.info-cell');
+  const mapUrl=safeUrl(u.mapaUrl||'');
+  if(cells[0]){
+    const v=cells[0].querySelector('.v');
+    if(v)v.innerHTML=[u.direccion,u.barrio,u.ciudad,u.cp?'CP '+u.cp:''].filter(Boolean).map(esc).join('<br>');
+    const map=cells[0].querySelector('.map-action'), mapLink=map?.querySelector('.map-cta');
+    if(mapLink){mapLink.href=mapUrl||'#';mapLink.hidden=!mapUrl;}
+    if(map)map.hidden=!mapUrl;
+    cells[0].hidden=!(u.direccion||u.barrio||u.ciudad||u.cp||mapUrl);
+  }
+  if(cells[1]){const v=cells[1].querySelector('.v');if(v)v.innerHTML=[(phoneHref(u.telefono))?`<a href="${esc(phoneHref(u.telefono))}">${esc(u.telefono)}</a>`:'',u.email?`<a href="mailto:${esc(u.email)}">${esc(u.email)}</a>`:''].filter(Boolean).join('<br>');cells[1].hidden=!(phoneHref(u.telefono)||u.email);}
+  const desc=section.querySelector('.section-head > p'); if(desc){desc.textContent=u.descripcion||'';desc.hidden=!u.descripcion;}
+  renderHorarioPublico(); hideIfEmpty(SEC.ubicacion,!!(u.direccion||u.barrio||u.ciudad||u.cp||phoneHref(u.telefono)||u.email||u.descripcion||hasHorarios()||mapUrl));
+}
+function renderHorarioPublico(){
+  const card=$('horario'); if(!card)return; const show=hasHorarios(); card.hidden=!show;if(!show)return;
+  const list=$('hoursList'); if(list){const hs=normalizeHorarios();const t=(businessWeekday()+6)%7;list.innerHTML=hs.map((h,i)=>`<li class="${i===t?'today':''}"><span class="d">${esc(h.dia)}</span><span class="h">${h.cerrado?'Cerrado':h.apertura&&h.cierre?esc(h.apertura)+' – '+esc(h.cierre):'—'}</span></li>`).join('');}
+  renderStatus();
+}
+function renderStatus(){
+  const badge = $('statusBadge'), line = $('todayLine');
+  if(!badge || !hasHorarios()) return;
+  const hors = normalizeHorarios();
+  const t = (businessWeekday()+6)%7;
+  const hoy = hors[t];
+  const toMin = s => { const [a,b] = String(s||'0:0').split(':').map(Number); return a*60+(b||0); };
+  const fmt = s => s ? s.replace(/^0/,'') : '';
+  if(!hoy.cerrado && !(hoy.apertura && hoy.cierre)){ badge.style.display='none'; line.textContent=''; return; }
+  badge.style.display = '';
+  const now = businessParts(), m = now.hour*60+now.minute;
+  let status = 'Cerrado ahora', detail = '', cls = 'closed';
+  const proximo = () => {
+    for(let i=1;i<=7;i++){
+      const n = hors[(t+i)%7];
+      if(n && !n.cerrado && n.apertura && n.cierre) return i===1 ? `Abre mañana a las ${fmt(n.apertura)}` : `Abre el ${n.dia} a las ${fmt(n.apertura)}`;
+    }
+    return '';
+  };
+  if(hoy.cerrado){
+    status = 'Cerrado hoy'; detail = proximo();
+  } else {
+    const o = toMin(hoy.apertura), c = toMin(hoy.cierre);
+    if(m>=o && m<c){
+      if(c-m<=60){ status='Cierra pronto'; detail=`Cierra a las ${fmt(hoy.cierre)}`; }
+      else { status='Abierto ahora'; detail=`Hasta las ${fmt(hoy.cierre)}`; }
+      cls = 'open';
+    } else if(m<o){
+      if(o-m<=60){ status='Abre pronto'; detail=`Abre a las ${fmt(hoy.apertura)}`; }
+      else { status='Cerrado ahora'; detail=`Abre hoy a las ${fmt(hoy.apertura)}`; }
+    } else {
+      detail = proximo();
+    }
+  }
+  badge.className = 'status ' + cls;
+  badge.textContent = status;
+  line.innerHTML = `Hoy · ${esc(hoy.dia)}<br><em>${esc(detail||'Cerrado')}</em>`;
+}
+function renderNosotros(){
+  const n=state.nosotros||{}, sec=$('acerca'); if(!sec)return;
+  const title=sec.querySelector('.about-inner .h-md'); if(title)title.textContent=n.titulo||'Nuestra filosofía';
+  const paragraphs=sec.querySelector('.about-paragraphs');
+  const paragraphList=(n.parrafos||[]).filter(x=>String(x||'').trim());
+  if(paragraphs) paragraphs.innerHTML=paragraphList.map(x=>`<p>${esc(x)}</p>`).join('');
+  const feats=sec.querySelector('.feature-row');
+  const features=(n.features||[]).filter(x=>String(x||'').trim());
+  if(feats)feats.innerHTML=features.map(x=>`<div class="feature">${esc(x)}</div>`).join('');
+  hideIfEmpty(SEC.acerca,!!(n.titulo||paragraphList.length||features.length));
+}
+function renderFooter(){
+  const m=state.marca||{},u=state.ubicacion||{},r=state.redes||{};
+  const foot=$('footer');if(!foot)return;
+  const brand=foot.querySelector('.footer-brand p');if(brand)brand.textContent=state.footer?.lema||m.eslogan||'';
+  const tel=foot.querySelector('.footer-col:nth-child(3) li:nth-child(2) a');
+  const telLink=phoneHref(u.telefono);
+  if(tel){if(telLink){tel.href=telLink;tel.textContent=u.telefono;tel.closest('li').hidden=false;}else{tel.removeAttribute('href');tel.textContent='';tel.closest('li').hidden=true;}}
+  const social=foot.querySelector('.footer-col:nth-child(4) ul');
+  const items=[];
+  const ig=socialUrl('instagram',r.instagram),fb=socialUrl('facebook',r.facebook),tt=socialUrl('tiktok',r.tiktok),wa=resolveWhatsAppConfig()?.url||'';
+  if(ig)items.push(['Instagram',ig]);if(fb)items.push(['Facebook',fb]);if(tt)items.push(['TikTok',tt]);if(wa)items.push(['WhatsApp',wa]);
+  if(social){social.innerHTML=items.map(([n,url])=>`<li><a href="${esc(url)}" target="_blank" rel="noopener">${n}</a></li>`).join('');social.closest('.footer-col').hidden=!items.length;}
+  const hoursBtn=foot.querySelector('#footerHours');if(hoursBtn)hoursBtn.closest('li').hidden=!hasHorarios();
+  const hoursCol=foot.querySelector('.footer-col:nth-child(3)');if(hoursCol)hoursCol.hidden=!(hasHorarios()||!!telLink);
+  const socialCol=foot.querySelector('.footer-col:nth-child(4)');if(socialCol)socialCol.hidden=!items.length;
+  const copy=foot.querySelector('#footerCopyrightName');if(copy)copy.textContent=m.nombre||'';
+  const block=foot.querySelector('.footer-brand-block');
+  if(block){const n=block.querySelector('.footer-brand-name'),tag=block.querySelector('.footer-brand-tag');if(n)n.textContent=m.nombre||'';if(tag)tag.textContent=m.eslogan||'';}
+  if($('year'))$('year').textContent=businessParts().year;
+}
+
+function renderAll(){
+  const setupScreen=document.getElementById('site-unconfigured-screen');
+  if(setupScreen) setupScreen.remove();
+  document.documentElement.classList.add('firebase-ready');
+  configured=true;
+  renderMarca();renderHero();renderDatos();renderServicios();renderGaleria();renderBarberos();renderResenas();renderCta();renderUbicacion();renderNosotros();renderFooter();renderLegal();renderSeo();updateNavLinks();
+}
+function updateNavLinks(){
+  const book=canBook();document.querySelectorAll('[data-res-book]').forEach(el=>el.style.display=book?'':'none');
+}
+function showUnconfigured(){
+  document.documentElement.classList.add('firebase-ready');
+  configured=false;
+  let screen=document.getElementById('site-unconfigured-screen');
+  if(!screen){
+    screen=document.createElement('main');
+    screen.id='site-unconfigured-screen';
+    screen.setAttribute('role','status');
+    screen.style.cssText='position:fixed;inset:0;z-index:2147483000;min-height:100svh;display:grid;place-items:center;text-align:center;padding:24px;background:#0a0a0a;color:#fafafa;font-family:Inter,Arial,sans-serif';
+    screen.innerHTML='<div><h1 style="font-size:clamp(2rem,8vw,5rem);margin:16px 0">SITIO EN CONFIGURACIÓN</h1><p>Vuelve pronto.</p></div>';
+    document.body.appendChild(screen);
+  }
+  screen.style.display='grid';
+}
+
+loadAndApply();
+</script>
+
+<style id="style1-servicios-numeracion-visible">
+/* Numeración de servicios: visible también en móvil y tablet.
+   En pantallas pequeñas se presenta sobre la imagen para conservar
+   intacta la composición original de las tarjetas. */
+/* Numeración de servicios: etiqueta compacta en cuadrado, igual al lenguaje visual de Barberos. */
+#servicios .svc{position:relative;}
+#servicios .svc-num{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  position:absolute;
+  top:16px;
+  left:16px;
+  z-index:3;
+  min-width:27px;
+  height:22px;
+  padding:0 7px;
+  background:var(--ink);
+  color:var(--bg);
+  font-family:var(--mono);
+  font-size:.6rem;
+  font-weight:500;
+  line-height:1;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+  white-space:nowrap;
+  pointer-events:none;
+}
+@media (min-width:1024px){
+  #servicios .svc{
+    grid-template-columns:minmax(140px,0.75fr) minmax(0,1fr) minmax(90px,auto);
+    grid-template-areas:"img name price" "img side side";
+  }
+  #servicios .svc-num{top:20px;left:20px;}
+}
+
+
+/* ESTILO 1 — MODAL DE RESERVAS: IMAGEN DE BARBERO CUADRADA */
+.res-barber-img,
+.res-barber-img img {
+  border-radius: 0;
+}
+
+
+
+/* ESTILO 1 — MODAL: EVITAR QUE LA BARRA DE PASOS SE RECORTE EN MÓVIL Y TABLET */
+@media (max-width:919px) {
+  .res-steps {
+    justify-content:space-between;
+    gap:4px;
+    padding-inline:12px;
+    overflow-x:hidden;
+  }
+  .res-step {
+    gap:0;
+    padding:4px;
+    flex:0 0 auto;
+  }
+  .res-step .lbl {
+    display:none;
+  }
+  .res-steps .sep {
+    flex:1 1 8px;
+    min-width:4px;
+    max-width:18px;
+  }
+}
+
+
+
+/* ESTILO 1 — MODAL EN HORIZONTAL: TARJETAS COMPLETAS SIN DESPLAZAMIENTO LATERAL */
+@media (max-height:520px) and (orientation:landscape) {
+  .res-body {
+    width:100%;
+    min-width:0;
+    overflow-x:hidden;
+    overflow-y:auto;
+  }
+  .res-barbers {
+    width:100%;
+    min-width:0;
+    grid-template-columns:minmax(0,1fr);
+  }
+  .res-barber {
+    width:100%;
+    min-width:0;
+    grid-template-columns:56px minmax(0,1fr);
+  }
+  .res-barber-info,
+  .res-barber-name,
+  .res-barber-role,
+  .res-barber-specialty {
+    min-width:0;
+    max-width:100%;
+  }
+}
+
+
+
+/* ESTILO 1 — MÓVIL HORIZONTAL: DESPLAZAR TODO EL MODAL HASTA LOS BOTONES */
+@media (max-height:520px) and (orientation:landscape) {
+  .res-modal {
+    display:block;
+    overflow-x:hidden;
+    overflow-y:auto;
+    -webkit-overflow-scrolling:touch;
+    padding:0;
+  }
+  .res-box {
+    width:100%;
+    height:auto;
+    min-height:0;
+    max-height:none;
+    margin:0 auto;
+    display:flex;
+    flex-direction:column;
+    overflow:visible;
+    transform:none;
+  }
+  .res-head,
+  .res-steps,
+  .res-body,
+  .res-foot {
+    flex:0 0 auto;
+  }
+  .res-body {
+    min-height:0;
+    overflow:visible;
+    padding-bottom:18px;
+  }
+  .res-foot {
+    position:static;
+    display:flex;
+    width:100%;
+    background:var(--bg);
+    padding-bottom:calc(12px + env(safe-area-inset-bottom, 0px));
+  }
+}
+
+</style>
+
+</body>
+</html>
